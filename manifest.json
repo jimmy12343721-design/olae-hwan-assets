@@ -1,0 +1,4742 @@
+{
+  "repo": "jimmy12343721-design/olae-hwan-assets",
+  "branch": "main",
+  "raw_base": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/",
+  "generated": "2026-12-20",
+  "notes": [
+    "Olae／HWÀN 照片直接取自測試站 repo（v4-text）images/ 內已縮至長邊 1600px 的壓縮版，位元組完全相同，未重新壓縮。",
+    "主頁 home.svg 為 hwanstainedglass-sys/olaeh-wan 的「網頁.svg」原檔，未修改；主頁沒有引用 網頁.png，因此未收錄。",
+    "Olae 與 HWÀN 的陶瓷蠟筆彩繪 4 張照片內容相同，為了各站資料夾完整，兩邊各放一份。",
+    "mappings 每一列是一個「舊引用 → 新網址」對照；同一張圖可能被多處引用，所以列數多於檔案數。"
+  ],
+  "folders": [
+    {
+      "folder": "homepage",
+      "course": "主頁首圖",
+      "count": 1,
+      "size_bytes": 1038196
+    },
+    {
+      "folder": "hwan/crayon",
+      "course": "陶瓷蠟筆彩繪｜藝品體驗系列",
+      "count": 4,
+      "size_bytes": 785858
+    },
+    {
+      "folder": "hwan/diamond-mirror",
+      "course": "菱形鏡｜盒子/鏡子系列",
+      "count": 2,
+      "size_bytes": 261444
+    },
+    {
+      "folder": "hwan/flower-glass-plate",
+      "course": "花花玻璃盤｜盒子/鏡子系列",
+      "count": 2,
+      "size_bytes": 652603
+    },
+    {
+      "folder": "hwan/flower-mirror",
+      "course": "花花鏡｜盒子/鏡子系列",
+      "count": 2,
+      "size_bytes": 526497
+    },
+    {
+      "folder": "hwan/hanging-ornament",
+      "course": "玻璃小吊飾（各款式）｜吊飾系列",
+      "count": 13,
+      "size_bytes": 3485913
+    },
+    {
+      "folder": "hwan/jewelry-box",
+      "course": "飾品盒｜盒子/鏡子系列",
+      "count": 3,
+      "size_bytes": 941254
+    },
+    {
+      "folder": "hwan/large-butterfly-a",
+      "course": "大蝴蝶 (A款) - 經典圓潤｜大蝴蝶系列",
+      "count": 2,
+      "size_bytes": 250356
+    },
+    {
+      "folder": "hwan/large-butterfly-b",
+      "course": "大蝴蝶 (B款) - 靈動展翅｜大蝴蝶系列",
+      "count": 2,
+      "size_bytes": 289726
+    },
+    {
+      "folder": "hwan/large-butterfly-c",
+      "course": "大蝴蝶 (C款) - 華麗對稱｜大蝴蝶系列",
+      "count": 2,
+      "size_bytes": 248408
+    },
+    {
+      "folder": "hwan/large-lamp-a",
+      "course": "大燈 A 款｜燈具系列",
+      "count": 7,
+      "size_bytes": 1468765
+    },
+    {
+      "folder": "hwan/large-lamp-b",
+      "course": "大燈 B 款｜燈具系列",
+      "count": 4,
+      "size_bytes": 532313
+    },
+    {
+      "folder": "hwan/large-lamp-c",
+      "course": "大燈 C 款｜燈具系列",
+      "count": 5,
+      "size_bytes": 1159815
+    },
+    {
+      "folder": "hwan/medium-butterfly-1",
+      "course": "中蝴蝶 ①｜中掛飾系列",
+      "count": 2,
+      "size_bytes": 558818
+    },
+    {
+      "folder": "hwan/medium-butterfly-2",
+      "course": "中蝴蝶 ②｜中掛飾系列",
+      "count": 2,
+      "size_bytes": 420826
+    },
+    {
+      "folder": "hwan/monstera",
+      "course": "龜背芋掛飾｜中掛飾系列",
+      "count": 2,
+      "size_bytes": 200348
+    },
+    {
+      "folder": "hwan/paper-crane",
+      "course": "紙鶴掛飾｜中掛飾系列",
+      "count": 2,
+      "size_bytes": 242420
+    },
+    {
+      "folder": "hwan/ribbon-mirror",
+      "course": "緞帶鏡手鏡｜盒子/鏡子系列",
+      "count": 3,
+      "size_bytes": 865672
+    },
+    {
+      "folder": "hwan/small-lamp-a",
+      "course": "小燈 A 款｜燈具系列",
+      "count": 2,
+      "size_bytes": 204088
+    },
+    {
+      "folder": "hwan/small-lamp-b",
+      "course": "小燈 B 款｜燈具系列",
+      "count": 1,
+      "size_bytes": 156602
+    },
+    {
+      "folder": "hwan/small-lamp-c",
+      "course": "小燈 C 款｜燈具系列",
+      "count": 3,
+      "size_bytes": 353434
+    },
+    {
+      "folder": "hwan/window-mirror",
+      "course": "小窗鏡子｜盒子/鏡子系列",
+      "count": 3,
+      "size_bytes": 544229
+    },
+    {
+      "folder": "olae/candle-afternoon-tea",
+      "course": "下午茶組合蠟燭｜蠟燭體驗系列",
+      "count": 4,
+      "size_bytes": 938679
+    },
+    {
+      "folder": "olae/candle-breakfast",
+      "course": "早餐組合蠟燭｜蠟燭體驗系列",
+      "count": 3,
+      "size_bytes": 714742
+    },
+    {
+      "folder": "olae/candle-cake",
+      "course": "4吋快樂蛋糕蠟燭｜蠟燭體驗系列",
+      "count": 4,
+      "size_bytes": 952970
+    },
+    {
+      "folder": "olae/candle-holder",
+      "course": "花瓣燭台｜蠟燭體驗系列",
+      "count": 9,
+      "size_bytes": 2470372
+    },
+    {
+      "folder": "olae/crayon",
+      "course": "陶瓷蠟筆彩繪｜藝品體驗系列",
+      "count": 4,
+      "size_bytes": 785858
+    },
+    {
+      "folder": "olae/moru-doll",
+      "course": "絨毛娃娃 Moru Doll｜藝品體驗系列",
+      "count": 5,
+      "size_bytes": 1348975
+    },
+    {
+      "folder": "olae/perfume",
+      "course": "淡香水調製 (30ml)｜調香體驗系列",
+      "count": 8,
+      "size_bytes": 1840357
+    },
+    {
+      "folder": "shared",
+      "course": "三站共用網站圖示 favicon",
+      "count": 1,
+      "size_bytes": 15086
+    }
+  ],
+  "files": [
+    {
+      "site": "homepage",
+      "folder": "homepage",
+      "course": "主頁首圖",
+      "new_path": "homepage/home.svg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/homepage/home.svg",
+      "role": "主頁首圖 SVG",
+      "size_bytes": 1038196,
+      "sha256": "e7986e87d36d0dda169ad67716a8d2eb6c9f034546c4065de584d5b6e052213d",
+      "width": null,
+      "height": null,
+      "format": "SVG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/olaeh-wan@main/%E7%B6%B2%E9%A0%81.svg"
+        },
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/olaeh-wan@a77fe8a6001a59adbf64032401d1bd47e237c889/%E7%B6%B2%E9%A0%81.svg"
+        },
+        {
+          "kind": "live_old_url",
+          "url": "https://fastly.jsdelivr.net/gh/hwanstainedglass-sys/olaeh-wan@main/%E7%B6%B2%E9%A0%81.svg"
+        },
+        {
+          "kind": "live_old_url",
+          "url": "https://gcore.jsdelivr.net/gh/hwanstainedglass-sys/olaeh-wan@main/%E7%B6%B2%E9%A0%81.svg"
+        },
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.statically.io/gh/hwanstainedglass-sys/olaeh-wan/main/%E7%B6%B2%E9%A0%81.svg"
+        },
+        {
+          "kind": "live_old_url",
+          "url": "https://raw.githubusercontent.com/hwanstainedglass-sys/olaeh-wan/main/%E7%B6%B2%E9%A0%81.svg"
+        },
+        {
+          "kind": "live_old_url",
+          "url": "https://raw.githubusercontent.com/hwanstainedglass-sys/olaeh-wan/a77fe8a6001a59adbf64032401d1bd47e237c889/%E7%B6%B2%E9%A0%81.svg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/crayon",
+      "course": "陶瓷蠟筆彩繪｜藝品體驗系列",
+      "new_path": "hwan/crayon/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/crayon/02.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 276482,
+      "sha256": "482ba01fe7e61603414e46c83526e7452d2925080ec8476f9e1c92b93eec51f7",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/crayon@main/crayon2.jpg",
+          "repo_path": "crayon/crayon2.jpg",
+          "original_size_bytes": 2327377,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/crayon/crayon-2.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/crayon",
+      "course": "陶瓷蠟筆彩繪｜藝品體驗系列",
+      "new_path": "hwan/crayon/03.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/crayon/03.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 181922,
+      "sha256": "296f84ec7d06fb608a58143d90a076cf25f30f79dc0016e86182eb55bb972ea3",
+      "width": 1320,
+      "height": 1320,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/crayon@main/crayon3.jpg",
+          "repo_path": "crayon/crayon3.jpg",
+          "original_size_bytes": 409672,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/crayon/crayon-3.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/crayon",
+      "course": "陶瓷蠟筆彩繪｜藝品體驗系列",
+      "new_path": "hwan/crayon/04.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/crayon/04.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 104816,
+      "sha256": "cf217bd9c0ca0cf375ab0f31fea00681a619d6e419f91d4ce1a34e66dc96e446",
+      "width": 1059,
+      "height": 1059,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/crayon@main/crayon4.jpg",
+          "repo_path": "crayon/crayon4.jpg",
+          "original_size_bytes": 242405,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/crayon/crayon-4.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/crayon",
+      "course": "陶瓷蠟筆彩繪｜藝品體驗系列",
+      "new_path": "hwan/crayon/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/crayon/cover.jpg",
+      "role": "封面",
+      "size_bytes": 222638,
+      "sha256": "45c09b7bf36333035815474b2fac78d3481a5f18a41cafacb31aa66dcc71abb8",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/crayon@main/crayon01.jpg",
+          "repo_path": "crayon/crayon01.jpg",
+          "original_size_bytes": 2546891,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/crayon/crayon-01.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/diamond-mirror",
+      "course": "菱形鏡｜盒子/鏡子系列",
+      "new_path": "hwan/diamond-mirror/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/diamond-mirror/02.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 119953,
+      "sha256": "9861c86a2d271184db76a8927291312d11a0e5f096106382541fd8ac000305b3",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/mirror@main/diamond2.jpg",
+          "repo_path": "mirror/diamond2.jpg",
+          "original_size_bytes": 692973,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/mirror/diamond-2.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/diamond-mirror",
+      "course": "菱形鏡｜盒子/鏡子系列",
+      "new_path": "hwan/diamond-mirror/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/diamond-mirror/cover.jpg",
+      "role": "封面",
+      "size_bytes": 141491,
+      "sha256": "67be01cb3c779bcf8c890956714bafb8287bb78b5ce6822ea56dc7c318d39ced",
+      "width": 1315,
+      "height": 1315,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/mirror@main/diamond1.jpg",
+          "repo_path": "mirror/diamond1.jpg",
+          "original_size_bytes": 615767,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/mirror/diamond-1.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/flower-glass-plate",
+      "course": "花花玻璃盤｜盒子/鏡子系列",
+      "new_path": "hwan/flower-glass-plate/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/flower-glass-plate/02.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 402387,
+      "sha256": "99a3e708d55f45e90c1e973c77b5eafb5c1104d6cbed6f507edd500528a2e53d",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Jewelry-box@main/Flower%20Jewelry%20Box2.jpg",
+          "repo_path": "Jewelry-box/Flower Jewelry Box2.jpg",
+          "original_size_bytes": 1985171,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/jewelry-box/flower-jewelry-box-2.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/flower-glass-plate",
+      "course": "花花玻璃盤｜盒子/鏡子系列",
+      "new_path": "hwan/flower-glass-plate/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/flower-glass-plate/cover.jpg",
+      "role": "封面",
+      "size_bytes": 250216,
+      "sha256": "1c8f9feea7b7ce3be841546c6f534ec11bfe1720d1f80f5baaacab84eb308f9b",
+      "width": 1280,
+      "height": 1280,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Jewelry-box@main/Flower%20Jewelry%20Box1.jpg",
+          "repo_path": "Jewelry-box/Flower Jewelry Box1.jpg",
+          "original_size_bytes": 1225091,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/jewelry-box/flower-jewelry-box-1.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/flower-mirror",
+      "course": "花花鏡｜盒子/鏡子系列",
+      "new_path": "hwan/flower-mirror/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/flower-mirror/02.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 402387,
+      "sha256": "99a3e708d55f45e90c1e973c77b5eafb5c1104d6cbed6f507edd500528a2e53d",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/mirror@main/Flower%20Mirror2.jpg",
+          "repo_path": "mirror/Flower Mirror2.jpg",
+          "original_size_bytes": 1985171,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/mirror/flower-mirror-2.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/flower-mirror",
+      "course": "花花鏡｜盒子/鏡子系列",
+      "new_path": "hwan/flower-mirror/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/flower-mirror/cover.jpg",
+      "role": "封面",
+      "size_bytes": 124110,
+      "sha256": "ab5d7b5fcaacced478df12b19d07fd317525aceb2126504c405329b9f34a4373",
+      "width": 1043,
+      "height": 1042,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/mirror@main/Flower%20Mirror1.JPG",
+          "repo_path": "mirror/Flower Mirror1.JPG",
+          "original_size_bytes": 801254,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/mirror/flower-mirror-1.jpg"
+        },
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/mirror@main/Flower%20Mirror1.jpg",
+          "repo_path": "mirror/Flower Mirror1.jpg",
+          "original_size_bytes": null,
+          "original_exists": false
+        },
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Mirror@main/Flower%20Mirror1.JPG",
+          "repo_path": "Mirror/Flower Mirror1.JPG",
+          "original_size_bytes": 801254,
+          "original_exists": true
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/hanging-ornament",
+      "course": "玻璃小吊飾（各款式）｜吊飾系列",
+      "new_path": "hwan/hanging-ornament/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/hanging-ornament/cover.jpg",
+      "role": "封面",
+      "size_bytes": 209050,
+      "sha256": "a32fe9e2e7255ea391c6aa3a8c1be62b374c60fd03ca6aa77987b430bbb46429",
+      "width": 1280,
+      "height": 1280,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/hwan-Hanging-ornament@main/hanging-ornament01.JPG",
+          "repo_path": "hwan-Hanging-ornament/hanging-ornament01.JPG",
+          "original_size_bytes": 1232237,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/hwan-hanging-ornament/hanging-ornament-01.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/hanging-ornament",
+      "course": "玻璃小吊飾（各款式）｜吊飾系列",
+      "new_path": "hwan/hanging-ornament/gallery-02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/hanging-ornament/gallery-02.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 191504,
+      "sha256": "2a05bb2391e3d9173e29f00ad404212b20629dfd8702397f974f40a5d6cc78f4",
+      "width": 1600,
+      "height": 1599,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/hwan-Hanging-ornament@main/hanging-ornament02.JPG",
+          "repo_path": "hwan-Hanging-ornament/hanging-ornament02.JPG",
+          "original_size_bytes": 1656254,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/hwan-hanging-ornament/hanging-ornament-02.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/hanging-ornament",
+      "course": "玻璃小吊飾（各款式）｜吊飾系列",
+      "new_path": "hwan/hanging-ornament/gallery-03.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/hanging-ornament/gallery-03.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 211090,
+      "sha256": "5608e16989015589f16781b548f0d8a59f7c34174cea30c678e49a8e0820a0b1",
+      "width": 1599,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/hwan-Hanging-ornament@main/hanging-ornament05.jpg",
+          "repo_path": "hwan-Hanging-ornament/hanging-ornament05.jpg",
+          "original_size_bytes": 301364,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/hwan-hanging-ornament/hanging-ornament-05.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/hanging-ornament",
+      "course": "玻璃小吊飾（各款式）｜吊飾系列",
+      "new_path": "hwan/hanging-ornament/gallery-04.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/hanging-ornament/gallery-04.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 433564,
+      "sha256": "4e5dbff633926a1c6f4ee6ce30caee0a0684652f7eb8a1ec13bb2aadd9b765ed",
+      "width": 1599,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/hwan-Hanging-ornament@main/hanging-ornament06.jpg",
+          "repo_path": "hwan-Hanging-ornament/hanging-ornament06.jpg",
+          "original_size_bytes": 544745,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/hwan-hanging-ornament/hanging-ornament-06.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/hanging-ornament",
+      "course": "玻璃小吊飾（各款式）｜吊飾系列",
+      "new_path": "hwan/hanging-ornament/gallery-05.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/hanging-ornament/gallery-05.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 341134,
+      "sha256": "822503d8e3219abe8cb1617a4b1b05d4466c31b230d922ad0a3c616e0e54b065",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/hwan-Hanging-ornament@main/hanging-ornament07.jpg",
+          "repo_path": "hwan-Hanging-ornament/hanging-ornament07.jpg",
+          "original_size_bytes": 514402,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/hwan-hanging-ornament/hanging-ornament-07.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/hanging-ornament",
+      "course": "玻璃小吊飾（各款式）｜吊飾系列",
+      "new_path": "hwan/hanging-ornament/style-03-cross.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/hanging-ornament/style-03-cross.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 372508,
+      "sha256": "ae36cb50100d62c4154dd080cef08951b6af29e075895ff91648a3692a9589da",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/hwan-Hanging-ornament@main/hanging-ornament03.JPG",
+          "repo_path": "hwan-Hanging-ornament/hanging-ornament03.JPG",
+          "original_size_bytes": 2863640,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/hwan-hanging-ornament/hanging-ornament-03.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/hanging-ornament",
+      "course": "玻璃小吊飾（各款式）｜吊飾系列",
+      "new_path": "hwan/hanging-ornament/style-04-cactus.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/hanging-ornament/style-04-cactus.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 70977,
+      "sha256": "38b9e588c0452f7cdf267d899f3b0c529dd2c350a49eeb08f948149a99eaff2c",
+      "width": 996,
+      "height": 996,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/hwan-Hanging-ornament@main/hanging-ornament04.JPG",
+          "repo_path": "hwan-Hanging-ornament/hanging-ornament04.JPG",
+          "original_size_bytes": 634380,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/hwan-hanging-ornament/hanging-ornament-04.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/hanging-ornament",
+      "course": "玻璃小吊飾（各款式）｜吊飾系列",
+      "new_path": "hwan/hanging-ornament/style-05-star.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/hanging-ornament/style-05-star.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 270338,
+      "sha256": "490faa96cd4b9e46d4f4caee56beb5eadc7308a60445880f5fd466005a0b34f9",
+      "width": 1599,
+      "height": 1599,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/hwan-Hanging-ornament@main/Hanging%20ornament05.jpg",
+          "repo_path": "hwan-Hanging-ornament/Hanging ornament05.jpg",
+          "original_size_bytes": 5446539,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/hwan-hanging-ornament/hanging-ornament-05-2.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/hanging-ornament",
+      "course": "玻璃小吊飾（各款式）｜吊飾系列",
+      "new_path": "hwan/hanging-ornament/style-06-clover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/hanging-ornament/style-06-clover.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 274181,
+      "sha256": "855be34a12a266658055e43aa7f3c8144604495fb3d0aca129692c0ac1d741e6",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/hwan-Hanging-ornament@main/Hanging%20ornament06.jpg",
+          "repo_path": "hwan-Hanging-ornament/Hanging ornament06.jpg",
+          "original_size_bytes": 3688776,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/hwan-hanging-ornament/hanging-ornament-06-2.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/hanging-ornament",
+      "course": "玻璃小吊飾（各款式）｜吊飾系列",
+      "new_path": "hwan/hanging-ornament/style-07-icecream.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/hanging-ornament/style-07-icecream.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 261661,
+      "sha256": "ea46e400865b0acba595f2803893dc27178cb989ef15c79b8100a77ec64c57f4",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/hwan-Hanging-ornament@main/Hanging%20ornament07.jpg",
+          "repo_path": "hwan-Hanging-ornament/Hanging ornament07.jpg",
+          "original_size_bytes": 5777683,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/hwan-hanging-ornament/hanging-ornament-07-2.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/hanging-ornament",
+      "course": "玻璃小吊飾（各款式）｜吊飾系列",
+      "new_path": "hwan/hanging-ornament/style-08-tulip.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/hanging-ornament/style-08-tulip.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 287410,
+      "sha256": "d65d47bfd4a4b541363f2fc3e6ab2d432e27237e1e442ddbc1e586872e57d050",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/hwan-Hanging-ornament@main/Hanging%20ornament08.jpg",
+          "repo_path": "hwan-Hanging-ornament/Hanging ornament08.jpg",
+          "original_size_bytes": 4046053,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/hwan-hanging-ornament/hanging-ornament-08.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/hanging-ornament",
+      "course": "玻璃小吊飾（各款式）｜吊飾系列",
+      "new_path": "hwan/hanging-ornament/style-09-heart-cherry.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/hanging-ornament/style-09-heart-cherry.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 278169,
+      "sha256": "c61a57feddfddaac1aef9a327501f80d21a68dfba6fae9236d58161c78a77ba9",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/hwan-Hanging-ornament@main/Hanging%20ornament09.jpg",
+          "repo_path": "hwan-Hanging-ornament/Hanging ornament09.jpg",
+          "original_size_bytes": 4241797,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/hwan-hanging-ornament/hanging-ornament-09.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/hanging-ornament",
+      "course": "玻璃小吊飾（各款式）｜吊飾系列",
+      "new_path": "hwan/hanging-ornament/style-10-round-cherry.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/hanging-ornament/style-10-round-cherry.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 284327,
+      "sha256": "00ce938a729aa0667febace60a0ba6ca349d67386a611bfb9c8b02c6f8425583",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/hwan-Hanging-ornament@main/Hanging%20ornament10.jpg",
+          "repo_path": "hwan-Hanging-ornament/Hanging ornament10.jpg",
+          "original_size_bytes": 4558741,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/hwan-hanging-ornament/hanging-ornament-10.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/jewelry-box",
+      "course": "飾品盒｜盒子/鏡子系列",
+      "new_path": "hwan/jewelry-box/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/jewelry-box/02.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 291677,
+      "sha256": "259fd06e87d7cf565106278cc0cd001b6c5f5f260124dbfb4572adf412ad5598",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Jewelry-box@main/Jewelry%20box2.jpg",
+          "repo_path": "Jewelry-box/Jewelry box2.jpg",
+          "original_size_bytes": 1364560,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/jewelry-box/jewelry-box-2.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/jewelry-box",
+      "course": "飾品盒｜盒子/鏡子系列",
+      "new_path": "hwan/jewelry-box/03.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/jewelry-box/03.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 160878,
+      "sha256": "cfea39bbb48b883c466dd47c7afab659f9f9e79e2bbc2415ce3df1a0ea651199",
+      "width": 900,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Jewelry-box@main/Jewelry%20box3.jpg",
+          "repo_path": "Jewelry-box/Jewelry box3.jpg",
+          "original_size_bytes": 864016,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/jewelry-box/jewelry-box-3.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/jewelry-box",
+      "course": "飾品盒｜盒子/鏡子系列",
+      "new_path": "hwan/jewelry-box/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/jewelry-box/cover.jpg",
+      "role": "封面",
+      "size_bytes": 488699,
+      "sha256": "c1bae5cf01758b5300bb92d1da0c3f514ea1fbd24947da769aa9bc471ce44d96",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Jewelry-box@main/Jewelry%20box1.jpg",
+          "repo_path": "Jewelry-box/Jewelry box1.jpg",
+          "original_size_bytes": 4263559,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/jewelry-box/jewelry-box-1.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/large-butterfly-a",
+      "course": "大蝴蝶 (A款) - 經典圓潤｜大蝴蝶系列",
+      "new_path": "hwan/large-butterfly-a/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/large-butterfly-a/02.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 129427,
+      "sha256": "67fe197fa27d4bce73ef5a949010415d654ebbf17f0083b9cdd8d4f1e4d801ef",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Medium-sized-ornament@main/Butterfly%20A2.jpg",
+          "repo_path": "Medium-sized-ornament/Butterfly A2.jpg",
+          "original_size_bytes": 897148,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/medium-sized-ornament/butterfly-a-2.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/large-butterfly-a",
+      "course": "大蝴蝶 (A款) - 經典圓潤｜大蝴蝶系列",
+      "new_path": "hwan/large-butterfly-a/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/large-butterfly-a/cover.jpg",
+      "role": "封面",
+      "size_bytes": 120929,
+      "sha256": "43de3203e765e3a2db4876c5c3b2a4ca7cad006b3fc0ad50ee37a07d09e123ef",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Medium-sized-ornament@main/Butterfly%20A1.jpg",
+          "repo_path": "Medium-sized-ornament/Butterfly A1.jpg",
+          "original_size_bytes": 1071505,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/medium-sized-ornament/butterfly-a-1.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/large-butterfly-b",
+      "course": "大蝴蝶 (B款) - 靈動展翅｜大蝴蝶系列",
+      "new_path": "hwan/large-butterfly-b/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/large-butterfly-b/02.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 221998,
+      "sha256": "b7c75d097235ba54c679e95686dc55167ee64554cf48cff7b06eebfae2a1d107",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Medium-sized-ornament@main/Butterfly%20B2.jpg",
+          "repo_path": "Medium-sized-ornament/Butterfly B2.jpg",
+          "original_size_bytes": 1515122,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/medium-sized-ornament/butterfly-b-2.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/large-butterfly-b",
+      "course": "大蝴蝶 (B款) - 靈動展翅｜大蝴蝶系列",
+      "new_path": "hwan/large-butterfly-b/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/large-butterfly-b/cover.jpg",
+      "role": "封面",
+      "size_bytes": 67728,
+      "sha256": "74211d8d5959313d48228a3ff5716bdfb4082faddacd40bd1f16bc7a3bc8a644",
+      "width": 800,
+      "height": 800,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Medium-sized-ornament@main/Butterfly%20B1.jpg",
+          "repo_path": "Medium-sized-ornament/Butterfly B1.jpg",
+          "original_size_bytes": 246582,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/medium-sized-ornament/butterfly-b-1.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/large-butterfly-c",
+      "course": "大蝴蝶 (C款) - 華麗對稱｜大蝴蝶系列",
+      "new_path": "hwan/large-butterfly-c/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/large-butterfly-c/02.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 50613,
+      "sha256": "86c7a69ce4e7a0bfcf2536daed4c06a4f2ffbc779a6dd1c0395e1893325eb72f",
+      "width": 800,
+      "height": 800,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Medium-sized-ornament@main/Butterfly%20C2.jpg",
+          "repo_path": "Medium-sized-ornament/Butterfly C2.jpg",
+          "original_size_bytes": 192129,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/medium-sized-ornament/butterfly-c-2.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/large-butterfly-c",
+      "course": "大蝴蝶 (C款) - 華麗對稱｜大蝴蝶系列",
+      "new_path": "hwan/large-butterfly-c/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/large-butterfly-c/cover.jpg",
+      "role": "封面",
+      "size_bytes": 197795,
+      "sha256": "9a8301f6a20daa3990caef13698630a83c2ce8ebda707c0fee46e06a9181c17d",
+      "width": 1280,
+      "height": 1280,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Medium-sized-ornament@main/Butterfly%20C1.jpg",
+          "repo_path": "Medium-sized-ornament/Butterfly C1.jpg",
+          "original_size_bytes": 1092503,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/medium-sized-ornament/butterfly-c-1.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/large-lamp-a",
+      "course": "大燈 A 款｜燈具系列",
+      "new_path": "hwan/large-lamp-a/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/large-lamp-a/02.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 244256,
+      "sha256": "3b3c90cc3a962a090fd26717ac3c01e26230ede168c53b20cf1171d3285c0776",
+      "width": 1279,
+      "height": 1599,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/lamp@main/bigA1.JPG",
+          "repo_path": "lamp/bigA1.JPG",
+          "original_size_bytes": 1148911,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/lamp/big-a-1.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/large-lamp-a",
+      "course": "大燈 A 款｜燈具系列",
+      "new_path": "hwan/large-lamp-a/03.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/large-lamp-a/03.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 222055,
+      "sha256": "6b7e1d2a81f03c2d9b2dd05d39215b2a7729bddb502db9a455f9f29600345b8c",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/lamp@main/bigA2.JPG",
+          "repo_path": "lamp/bigA2.JPG",
+          "original_size_bytes": 3584701,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/lamp/big-a-2.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/large-lamp-a",
+      "course": "大燈 A 款｜燈具系列",
+      "new_path": "hwan/large-lamp-a/04.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/large-lamp-a/04.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 229250,
+      "sha256": "ab95791d709a27e06fca9e7a92e6531773f6c6233bb96bcf022d2c9d77d648de",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/lamp@main/bigA3.jpg",
+          "repo_path": "lamp/bigA3.jpg",
+          "original_size_bytes": 1998542,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/lamp/big-a-3.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/large-lamp-a",
+      "course": "大燈 A 款｜燈具系列",
+      "new_path": "hwan/large-lamp-a/05.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/large-lamp-a/05.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 247251,
+      "sha256": "7ad434f526d81b69d0981d39dabe49763c34c8036bb4b1f04864b0b5815ac7a3",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/lamp@main/bigA4.jpg",
+          "repo_path": "lamp/bigA4.jpg",
+          "original_size_bytes": 3320784,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/lamp/big-a-4.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/large-lamp-a",
+      "course": "大燈 A 款｜燈具系列",
+      "new_path": "hwan/large-lamp-a/06.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/large-lamp-a/06.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 152073,
+      "sha256": "f131fdca62363c0a4a5d59855a0adbf59b005c9265cc085bc42137984cf46e7f",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/lamp@main/bigA5.jpg",
+          "repo_path": "lamp/bigA5.jpg",
+          "original_size_bytes": 3017248,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/lamp/big-a-5.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/large-lamp-a",
+      "course": "大燈 A 款｜燈具系列",
+      "new_path": "hwan/large-lamp-a/07.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/large-lamp-a/07.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 239026,
+      "sha256": "defa987f14cb3d93020a1ac1a01c746edcc4da8c200e9f9e995bf1e09e58b026",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/lamp@main/bigA6.jpg",
+          "repo_path": "lamp/bigA6.jpg",
+          "original_size_bytes": 4515273,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/lamp/big-a-6.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/large-lamp-a",
+      "course": "大燈 A 款｜燈具系列",
+      "new_path": "hwan/large-lamp-a/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/large-lamp-a/cover.jpg",
+      "role": "封面",
+      "size_bytes": 134854,
+      "sha256": "c4b49c85ae288a69d503c45ba2fccb0355261136a86d8168e2ab959ca2217f95",
+      "width": 1199,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/lamp@main/A01.jpg",
+          "repo_path": "lamp/A01.jpg",
+          "original_size_bytes": 6276159,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/lamp/a-01.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/large-lamp-b",
+      "course": "大燈 B 款｜燈具系列",
+      "new_path": "hwan/large-lamp-b/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/large-lamp-b/02.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 179477,
+      "sha256": "88e17811df7035c674a2a25a7d65c0d66637bb31d7d697fd0ecbc3c2d0312dbf",
+      "width": 1280,
+      "height": 1280,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/lamp@main/big%EF%BC%A32.JPG",
+          "repo_path": "lamp/bigＣ2.JPG",
+          "original_size_bytes": 1140550,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/lamp/big-c-2.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/large-lamp-b",
+      "course": "大燈 B 款｜燈具系列",
+      "new_path": "hwan/large-lamp-b/03.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/large-lamp-b/03.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 143576,
+      "sha256": "122f5187bebe5197b026b625d5467e4e228659ae5bd1242853923aaaf5a9a35c",
+      "width": 1280,
+      "height": 1280,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/lamp@main/big%EF%BC%A33.JPG",
+          "repo_path": "lamp/bigＣ3.JPG",
+          "original_size_bytes": 1064563,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/lamp/big-c-3.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/large-lamp-b",
+      "course": "大燈 B 款｜燈具系列",
+      "new_path": "hwan/large-lamp-b/04.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/large-lamp-b/04.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 90616,
+      "sha256": "58c72ecd863754bb34c4474e0ee21469eb661f0209739030ef2ecf6413c85ac4",
+      "width": 899,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/lamp@main/big%EF%BC%A31.jpg",
+          "repo_path": "lamp/bigＣ1.jpg",
+          "original_size_bytes": 946999,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/lamp/big-c-1.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/large-lamp-b",
+      "course": "大燈 B 款｜燈具系列",
+      "new_path": "hwan/large-lamp-b/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/large-lamp-b/cover.jpg",
+      "role": "封面",
+      "size_bytes": 118644,
+      "sha256": "608fe950e375867615af9fb580450624c6aa915fed12b75b17cae46ce9ce725c",
+      "width": 1199,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/lamp@main/B1.jpg",
+          "repo_path": "lamp/B1.jpg",
+          "original_size_bytes": 5169819,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/lamp/b-1.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/large-lamp-c",
+      "course": "大燈 C 款｜燈具系列",
+      "new_path": "hwan/large-lamp-c/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/large-lamp-c/02.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 176404,
+      "sha256": "d361b498a2333dfa89df83cfecd3e3966c0c9410e9d5e9e2f520fec8298be5d8",
+      "width": 888,
+      "height": 1579,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/lamp@main/big%EF%BC%A41.jpg",
+          "repo_path": "lamp/bigＤ1.jpg",
+          "original_size_bytes": 884037,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/lamp/big-d-1.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/large-lamp-c",
+      "course": "大燈 C 款｜燈具系列",
+      "new_path": "hwan/large-lamp-c/03.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/large-lamp-c/03.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 116183,
+      "sha256": "5e83b8ac469204811e76ec832208c1646c8cb7f58eb3143935f6aef5832b69f4",
+      "width": 1066,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/lamp@main/big%EF%BC%A43.JPG",
+          "repo_path": "lamp/bigＤ3.JPG",
+          "original_size_bytes": 1351830,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/lamp/big-d-3.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/large-lamp-c",
+      "course": "大燈 C 款｜燈具系列",
+      "new_path": "hwan/large-lamp-c/04.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/large-lamp-c/04.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 331867,
+      "sha256": "e72b6fd3d8e312df1654fd82f4eaa10fd6df20604af6a0a3a3b9d81e96c3d63b",
+      "width": 1200,
+      "height": 1500,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/lamp@main/big%EF%BC%A42.JPG",
+          "repo_path": "lamp/bigＤ2.JPG",
+          "original_size_bytes": 1188382,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/lamp/big-d-2.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/large-lamp-c",
+      "course": "大燈 C 款｜燈具系列",
+      "new_path": "hwan/large-lamp-c/05.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/large-lamp-c/05.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 379261,
+      "sha256": "2808cc17ffc134a8975cdbc6c73afd170e206747bf1d2fa77ec4fa0f9182b1e1",
+      "width": 1280,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/lamp@main/big%EF%BC%A44.JPG",
+          "repo_path": "lamp/bigＤ4.JPG",
+          "original_size_bytes": 1356520,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/lamp/big-d-4.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/large-lamp-c",
+      "course": "大燈 C 款｜燈具系列",
+      "new_path": "hwan/large-lamp-c/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/large-lamp-c/cover.jpg",
+      "role": "封面",
+      "size_bytes": 156100,
+      "sha256": "8ebe43f46f4045873db1986aa34afd93442c1a7c00eb6a17e5802a16ffec96da",
+      "width": 1199,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/lamp@main/C1.jpg",
+          "repo_path": "lamp/C1.jpg",
+          "original_size_bytes": 7116535,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/lamp/c-1.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/medium-butterfly-1",
+      "course": "中蝴蝶 ①｜中掛飾系列",
+      "new_path": "hwan/medium-butterfly-1/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/medium-butterfly-1/02.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 180202,
+      "sha256": "275cfebe91edecbb2b0c07b89217d66b7cc3cbaa2071ce80041f9960f03cc160",
+      "width": 1099,
+      "height": 1099,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Medium-sized-ornament@main/medium-sized%20butterfly02.JPG",
+          "repo_path": "Medium-sized-ornament/medium-sized butterfly02.JPG",
+          "original_size_bytes": 840023,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/medium-sized-ornament/medium-sized-butterfly-02.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/medium-butterfly-1",
+      "course": "中蝴蝶 ①｜中掛飾系列",
+      "new_path": "hwan/medium-butterfly-1/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/medium-butterfly-1/cover.jpg",
+      "role": "封面",
+      "size_bytes": 378616,
+      "sha256": "6fb2006d659d0fc7b1db4b323302b0a5c92a4a6f77a2633f2406bf962718629d",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Medium-sized-ornament@main/medium-sized%20butterfly01.JPG",
+          "repo_path": "Medium-sized-ornament/medium-sized butterfly01.JPG",
+          "original_size_bytes": 2643455,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/medium-sized-ornament/medium-sized-butterfly-01.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/medium-butterfly-2",
+      "course": "中蝴蝶 ②｜中掛飾系列",
+      "new_path": "hwan/medium-butterfly-2/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/medium-butterfly-2/02.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 287134,
+      "sha256": "f790d4f77f9414f9919e0739c815a74ca7979ed37f84fe7f1424ef9fa42daa03",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Medium-sized-ornament@main/medium-sized%20butterfly-2-02.jpg",
+          "repo_path": "Medium-sized-ornament/medium-sized butterfly-2-02.jpg",
+          "original_size_bytes": 4633918,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/medium-sized-ornament/medium-sized-butterfly-2-02.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/medium-butterfly-2",
+      "course": "中蝴蝶 ②｜中掛飾系列",
+      "new_path": "hwan/medium-butterfly-2/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/medium-butterfly-2/cover.jpg",
+      "role": "封面",
+      "size_bytes": 133692,
+      "sha256": "941f617733bc032597aa5742aeaade799e115036f5f15de2838647b7f23e45de",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Medium-sized-ornament@main/medium-sized%20butterfly-2-01.jpg",
+          "repo_path": "Medium-sized-ornament/medium-sized butterfly-2-01.jpg",
+          "original_size_bytes": 1009763,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/medium-sized-ornament/medium-sized-butterfly-2-01.jpg"
+        },
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Medium-sized-ornament@main/medium-sized%20butterfly-2-01.JPG",
+          "repo_path": "Medium-sized-ornament/medium-sized butterfly-2-01.JPG",
+          "original_size_bytes": null,
+          "original_exists": false
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/monstera",
+      "course": "龜背芋掛飾｜中掛飾系列",
+      "new_path": "hwan/monstera/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/monstera/02.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 96103,
+      "sha256": "585f3d40b74448694a2aaccd3ef365926387c159a840c352fca631bb7e672541",
+      "width": 1600,
+      "height": 1599,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Medium-sized-ornament@main/Tortoise%20Shell%20Taro02.JPG",
+          "repo_path": "Medium-sized-ornament/Tortoise Shell Taro02.JPG",
+          "original_size_bytes": 883858,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/medium-sized-ornament/tortoise-shell-taro-02.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/monstera",
+      "course": "龜背芋掛飾｜中掛飾系列",
+      "new_path": "hwan/monstera/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/monstera/cover.jpg",
+      "role": "封面",
+      "size_bytes": 104245,
+      "sha256": "489e7074c1bb5550f8b2ef403f095210735d84a6d4a2a4f5b377cab14cf52d67",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Medium-sized-ornament@main/Tortoise%20Shell%20Taro01.jpg",
+          "repo_path": "Medium-sized-ornament/Tortoise Shell Taro01.jpg",
+          "original_size_bytes": 703756,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/medium-sized-ornament/tortoise-shell-taro-01.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/paper-crane",
+      "course": "紙鶴掛飾｜中掛飾系列",
+      "new_path": "hwan/paper-crane/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/paper-crane/02.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 139574,
+      "sha256": "6b3492e216dddaf77c5786975b9d3039f04c340e2fbe8acd4a8c5e2f895c5b7d",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Medium-sized-ornament@main/Paper%20crane02.JPG",
+          "repo_path": "Medium-sized-ornament/Paper crane02.JPG",
+          "original_size_bytes": 896970,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/medium-sized-ornament/paper-crane-02.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/paper-crane",
+      "course": "紙鶴掛飾｜中掛飾系列",
+      "new_path": "hwan/paper-crane/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/paper-crane/cover.jpg",
+      "role": "封面",
+      "size_bytes": 102846,
+      "sha256": "85dbccb472e88406699c8d14373f8f83dc8ffe7c4a3c6a41bea05b8737e7b51f",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Medium-sized-ornament@main/Paper%20crane01.JPG",
+          "repo_path": "Medium-sized-ornament/Paper crane01.JPG",
+          "original_size_bytes": 1116580,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/medium-sized-ornament/paper-crane-01.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/ribbon-mirror",
+      "course": "緞帶鏡手鏡｜盒子/鏡子系列",
+      "new_path": "hwan/ribbon-mirror/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/ribbon-mirror/02.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 365650,
+      "sha256": "c15ffea7728761d7d24bee878d872963c277aca60da8f791fc21aead83ef7f41",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/mirror@main/ribbon2.jpg",
+          "repo_path": "mirror/ribbon2.jpg",
+          "original_size_bytes": null,
+          "original_exists": false
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/mirror/ribbon-2.jpg"
+        },
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/mirror@main/ribbon2.JPG",
+          "repo_path": "mirror/ribbon2.JPG",
+          "original_size_bytes": 2351250,
+          "original_exists": true
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/ribbon-mirror",
+      "course": "緞帶鏡手鏡｜盒子/鏡子系列",
+      "new_path": "hwan/ribbon-mirror/03.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/ribbon-mirror/03.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 284758,
+      "sha256": "22b2f002746460003df5eafc74bdc5bf0c107d3d6f1370e81e9a7276bdd837d9",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/mirror@main/ribbon3.jpg",
+          "repo_path": "mirror/ribbon3.jpg",
+          "original_size_bytes": 1628854,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/mirror/ribbon-3.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/ribbon-mirror",
+      "course": "緞帶鏡手鏡｜盒子/鏡子系列",
+      "new_path": "hwan/ribbon-mirror/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/ribbon-mirror/cover.jpg",
+      "role": "封面",
+      "size_bytes": 215264,
+      "sha256": "478dfcd209f862ece087f6abb5c92fdbf5732f7de05853478cdd162f433708d8",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/mirror@main/ribbon1.JPG",
+          "repo_path": "mirror/ribbon1.JPG",
+          "original_size_bytes": 2620075,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/mirror/ribbon-1.jpg"
+        },
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/mirror@main/ribbon1.jpg",
+          "repo_path": "mirror/ribbon1.jpg",
+          "original_size_bytes": null,
+          "original_exists": false
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/small-lamp-a",
+      "course": "小燈 A 款｜燈具系列",
+      "new_path": "hwan/small-lamp-a/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/small-lamp-a/02.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 120107,
+      "sha256": "3d6c8a0c0030195e0589f88d5bc457de1865db249b8153cc1f2388f2232aa210",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/small@main/Small%EF%BC%A12.jpg",
+          "repo_path": "small/SmallＡ2.jpg",
+          "original_size_bytes": 1069498,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/small/small-a-2.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/small-lamp-a",
+      "course": "小燈 A 款｜燈具系列",
+      "new_path": "hwan/small-lamp-a/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/small-lamp-a/cover.jpg",
+      "role": "封面",
+      "size_bytes": 83981,
+      "sha256": "4ba6a57c489cb2bb7c21e6974a15919c1e321f0fdfd5183c3cc788144cee0782",
+      "width": 1599,
+      "height": 1599,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/small@main/Small%EF%BC%A11.jpg",
+          "repo_path": "small/SmallＡ1.jpg",
+          "original_size_bytes": 1498187,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/small/small-a-1.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/small-lamp-b",
+      "course": "小燈 B 款｜燈具系列",
+      "new_path": "hwan/small-lamp-b/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/small-lamp-b/cover.jpg",
+      "role": "封面",
+      "size_bytes": 156602,
+      "sha256": "33de84c42a4f0e48a9a532931c25001260880fc1523ffb53c1d7cfe7a5886b19",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/small@main/SmallB1.jpg",
+          "repo_path": "small/SmallB1.jpg",
+          "original_size_bytes": 870020,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/small/small-b-1.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/small-lamp-c",
+      "course": "小燈 C 款｜燈具系列",
+      "new_path": "hwan/small-lamp-c/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/small-lamp-c/02.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 135137,
+      "sha256": "0b144c15a9e92a074fb7d440c8690fe0a1674d797ed360c1ceed3bcbd195fc63",
+      "width": 1280,
+      "height": 1280,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/small@main/SmallC2.JPG",
+          "repo_path": "small/SmallC2.JPG",
+          "original_size_bytes": 1013715,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/small/small-c-2.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/small-lamp-c",
+      "course": "小燈 C 款｜燈具系列",
+      "new_path": "hwan/small-lamp-c/03.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/small-lamp-c/03.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 81552,
+      "sha256": "7c9d5dcc0dbdd98b7e964ede61dc54638cae5ae7e574d82bd630de6c893162f8",
+      "width": 998,
+      "height": 998,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/small@main/SmallC3.JPG",
+          "repo_path": "small/SmallC3.JPG",
+          "original_size_bytes": 657129,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/small/small-c-3.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/small-lamp-c",
+      "course": "小燈 C 款｜燈具系列",
+      "new_path": "hwan/small-lamp-c/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/small-lamp-c/cover.jpg",
+      "role": "封面",
+      "size_bytes": 136745,
+      "sha256": "0c1f9a8ce09fb163f6a32463c04916048781f97a597dc6e50bdfa36ee7596975",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/small@main/Small%EF%BC%A31.jpg",
+          "repo_path": "small/SmallＣ1.jpg",
+          "original_size_bytes": 918449,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/small/small-c-1.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/window-mirror",
+      "course": "小窗鏡子｜盒子/鏡子系列",
+      "new_path": "hwan/window-mirror/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/window-mirror/02.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 152807,
+      "sha256": "381be2a58dfe88591eddacd686a5fe070ce4a09a05436c4914a78d793f44892e",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Mirror@main/window2.jpg",
+          "repo_path": "Mirror/window2.jpg",
+          "original_size_bytes": 1040259,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/mirror/window-2.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/window-mirror",
+      "course": "小窗鏡子｜盒子/鏡子系列",
+      "new_path": "hwan/window-mirror/03.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/window-mirror/03.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 181603,
+      "sha256": "0745e42e2ea9d2b885f74793f70d6242e4a6e4ecfb1ec0fdbd65c388bc527105",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Mirror@main/window3.jpg",
+          "repo_path": "Mirror/window3.jpg",
+          "original_size_bytes": 1176295,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/mirror/window-3.jpg"
+        }
+      ]
+    },
+    {
+      "site": "hwan",
+      "folder": "hwan/window-mirror",
+      "course": "小窗鏡子｜盒子/鏡子系列",
+      "new_path": "hwan/window-mirror/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/window-mirror/cover.jpg",
+      "role": "封面",
+      "size_bytes": 209819,
+      "sha256": "3ae4b7c41ba1b35378476809465ecc5e356bda74609f67ef86d5b3f0b06c65a1",
+      "width": 1228,
+      "height": 1228,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Mirror@main/window1.jpg",
+          "repo_path": "Mirror/window1.jpg",
+          "original_size_bytes": 1066008,
+          "original_exists": true
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/hwan-site-test@v4-text",
+          "path": "/images/mirror/window-1.jpg"
+        }
+      ]
+    },
+    {
+      "site": "olae",
+      "folder": "olae/candle-afternoon-tea",
+      "course": "下午茶組合蠟燭｜蠟燭體驗系列",
+      "new_path": "olae/candle-afternoon-tea/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/candle-afternoon-tea/02.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 90729,
+      "sha256": "c35c1cdce67c699bd8864ecd08d4a74e27d69ab40041df75483b11c8f925593e",
+      "width": 1036,
+      "height": 1036,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/afternoon-tea@main/afternoon%20tea2.jpg",
+          "raw_github_url": "https://raw.githubusercontent.com/hwanstainedglass-sys/afternoon-tea/main/afternoon%20tea2.jpg",
+          "original_size_bytes": 219639,
+          "test_site_path": "/images/courses/afternoon-tea/afternoon_tea2.jpg",
+          "test_site_repo": "jimmy12343721-design/olae-site-test@v4-text"
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/olae-site-test@v4-text",
+          "path": "/images/courses/afternoon-tea/afternoon_tea2.jpg"
+        }
+      ]
+    },
+    {
+      "site": "olae",
+      "folder": "olae/candle-afternoon-tea",
+      "course": "下午茶組合蠟燭｜蠟燭體驗系列",
+      "new_path": "olae/candle-afternoon-tea/03.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/candle-afternoon-tea/03.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 181107,
+      "sha256": "6fa81ad1961c0bd69db2de57bee36b40515f2f0cbd6fb06f3a71e8a3b8e563b5",
+      "width": 1320,
+      "height": 1320,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/afternoon-tea@main/afternoon%20tea3.jpg",
+          "raw_github_url": "https://raw.githubusercontent.com/hwanstainedglass-sys/afternoon-tea/main/afternoon%20tea3.jpg",
+          "original_size_bytes": 463163,
+          "test_site_path": "/images/courses/afternoon-tea/afternoon_tea3.jpg",
+          "test_site_repo": "jimmy12343721-design/olae-site-test@v4-text"
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/olae-site-test@v4-text",
+          "path": "/images/courses/afternoon-tea/afternoon_tea3.jpg"
+        }
+      ]
+    },
+    {
+      "site": "olae",
+      "folder": "olae/candle-afternoon-tea",
+      "course": "下午茶組合蠟燭｜蠟燭體驗系列",
+      "new_path": "olae/candle-afternoon-tea/04.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/candle-afternoon-tea/04.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 163758,
+      "sha256": "f9c8da30afa95786e16817691e8a7c03184ee6f5184e0495f72c2d8b5ad963e6",
+      "width": 1471,
+      "height": 1471,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/afternoon-tea@main/afternoon%20tea4.jpg",
+          "raw_github_url": "https://raw.githubusercontent.com/hwanstainedglass-sys/afternoon-tea/main/afternoon%20tea4.jpg",
+          "original_size_bytes": 385654,
+          "test_site_path": "/images/courses/afternoon-tea/afternoon_tea4.jpg",
+          "test_site_repo": "jimmy12343721-design/olae-site-test@v4-text"
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/olae-site-test@v4-text",
+          "path": "/images/courses/afternoon-tea/afternoon_tea4.jpg"
+        }
+      ]
+    },
+    {
+      "site": "olae",
+      "folder": "olae/candle-afternoon-tea",
+      "course": "下午茶組合蠟燭｜蠟燭體驗系列",
+      "new_path": "olae/candle-afternoon-tea/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/candle-afternoon-tea/cover.jpg",
+      "role": "封面",
+      "size_bytes": 503085,
+      "sha256": "9294b63c660b4ba3da691291ecee48213926fc2d00ef3a770caac2b807816f81",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/afternoon-tea@main/afternoon%20tea1.jpg",
+          "raw_github_url": "https://raw.githubusercontent.com/hwanstainedglass-sys/afternoon-tea/main/afternoon%20tea1.jpg",
+          "original_size_bytes": 3531713,
+          "test_site_path": "/images/courses/afternoon-tea/afternoon_tea1.jpg",
+          "test_site_repo": "jimmy12343721-design/olae-site-test@v4-text"
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/olae-site-test@v4-text",
+          "path": "/images/courses/afternoon-tea/afternoon_tea1.jpg"
+        },
+        {
+          "kind": "live_local_broken_file",
+          "path": "/workspace/hwan-site/live-2026-12-06/olae/images/courses/afternoon-tea/afternoon_tea1.jpg",
+          "size_bytes": 3630205,
+          "decodable": false,
+          "test_site_path": "/images/courses/afternoon-tea/afternoon_tea1.jpg",
+          "test_site_repo": "jimmy12343721-design/olae-site-test@v4-text"
+        }
+      ]
+    },
+    {
+      "site": "olae",
+      "folder": "olae/candle-breakfast",
+      "course": "早餐組合蠟燭｜蠟燭體驗系列",
+      "new_path": "olae/candle-breakfast/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/candle-breakfast/02.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 277374,
+      "sha256": "12ede1f4a9c6363204f12fa8aa582ae036c1579be8d1e8b5678113b56bd57bde",
+      "width": 1320,
+      "height": 1320,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/breakfast@main/breakfast2.jpg",
+          "raw_github_url": "https://raw.githubusercontent.com/hwanstainedglass-sys/breakfast/main/breakfast2.jpg",
+          "original_size_bytes": 602184,
+          "test_site_path": "/images/courses/breakfast/breakfast2.jpg",
+          "test_site_repo": "jimmy12343721-design/olae-site-test@v4-text"
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/olae-site-test@v4-text",
+          "path": "/images/courses/breakfast/breakfast2.jpg"
+        }
+      ]
+    },
+    {
+      "site": "olae",
+      "folder": "olae/candle-breakfast",
+      "course": "早餐組合蠟燭｜蠟燭體驗系列",
+      "new_path": "olae/candle-breakfast/03.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/candle-breakfast/03.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 219395,
+      "sha256": "683b8487fd6de7c17b734f35ee6724d5d939f0846dcc2834591ade8d37583524",
+      "width": 1320,
+      "height": 1320,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/breakfast@main/breakfast3.jpg",
+          "raw_github_url": "https://raw.githubusercontent.com/hwanstainedglass-sys/breakfast/main/breakfast3.jpg",
+          "original_size_bytes": 474266,
+          "test_site_path": "/images/courses/breakfast/breakfast3.jpg",
+          "test_site_repo": "jimmy12343721-design/olae-site-test@v4-text"
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/olae-site-test@v4-text",
+          "path": "/images/courses/breakfast/breakfast3.jpg"
+        }
+      ]
+    },
+    {
+      "site": "olae",
+      "folder": "olae/candle-breakfast",
+      "course": "早餐組合蠟燭｜蠟燭體驗系列",
+      "new_path": "olae/candle-breakfast/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/candle-breakfast/cover.jpg",
+      "role": "封面",
+      "size_bytes": 217973,
+      "sha256": "4d568751fcc23491782731ed4f1565b0f99ac51ee776545c43112becc7ced5ab",
+      "width": 1320,
+      "height": 1320,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/breakfast@main/breakfast1.jpg",
+          "raw_github_url": "https://raw.githubusercontent.com/hwanstainedglass-sys/breakfast/main/breakfast1.jpg",
+          "original_size_bytes": 496847,
+          "test_site_path": "/images/courses/breakfast/breakfast1.jpg",
+          "test_site_repo": "jimmy12343721-design/olae-site-test@v4-text"
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/olae-site-test@v4-text",
+          "path": "/images/courses/breakfast/breakfast1.jpg"
+        },
+        {
+          "kind": "live_local_broken_file",
+          "path": "/workspace/hwan-site/live-2026-12-06/olae/images/courses/breakfast/breakfast1.jpg",
+          "size_bytes": 909726,
+          "decodable": false,
+          "test_site_path": "/images/courses/breakfast/breakfast1.jpg",
+          "test_site_repo": "jimmy12343721-design/olae-site-test@v4-text"
+        }
+      ]
+    },
+    {
+      "site": "olae",
+      "folder": "olae/candle-cake",
+      "course": "4吋快樂蛋糕蠟燭｜蠟燭體驗系列",
+      "new_path": "olae/candle-cake/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/candle-cake/02.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 278762,
+      "sha256": "108a6d046459ba249fedf326069b15814a960e6699244c5cae2f10dc3c56b3ef",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/breakfast@main/cake2.jpg",
+          "raw_github_url": "https://raw.githubusercontent.com/hwanstainedglass-sys/breakfast/main/cake2.jpg",
+          "original_size_bytes": 1985443,
+          "test_site_path": "/images/courses/cake/cake2.jpg",
+          "test_site_repo": "jimmy12343721-design/olae-site-test@v4-text"
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/olae-site-test@v4-text",
+          "path": "/images/courses/cake/cake2.jpg"
+        }
+      ]
+    },
+    {
+      "site": "olae",
+      "folder": "olae/candle-cake",
+      "course": "4吋快樂蛋糕蠟燭｜蠟燭體驗系列",
+      "new_path": "olae/candle-cake/03.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/candle-cake/03.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 195255,
+      "sha256": "f17d869c8476583f67e72ec610b90e5ffffdccd62cb9ae9fc2564ef08faa8671",
+      "width": 1320,
+      "height": 1320,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/breakfast@main/cake3.jpg",
+          "raw_github_url": "https://raw.githubusercontent.com/hwanstainedglass-sys/breakfast/main/cake3.jpg",
+          "original_size_bytes": 448672,
+          "test_site_path": "/images/courses/cake/cake3.jpg",
+          "test_site_repo": "jimmy12343721-design/olae-site-test@v4-text"
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/olae-site-test@v4-text",
+          "path": "/images/courses/cake/cake3.jpg"
+        }
+      ]
+    },
+    {
+      "site": "olae",
+      "folder": "olae/candle-cake",
+      "course": "4吋快樂蛋糕蠟燭｜蠟燭體驗系列",
+      "new_path": "olae/candle-cake/04.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/candle-cake/04.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 204912,
+      "sha256": "d3ccbe35a94c342181af6c263918e497d9b38e34c4dd86731f3d850cfbd95929",
+      "width": 1320,
+      "height": 1320,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/breakfast@main/cake4.jpg",
+          "raw_github_url": "https://raw.githubusercontent.com/hwanstainedglass-sys/breakfast/main/cake4.jpg",
+          "original_size_bytes": 534735,
+          "test_site_path": "/images/courses/cake/cake4.jpg",
+          "test_site_repo": "jimmy12343721-design/olae-site-test@v4-text"
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/olae-site-test@v4-text",
+          "path": "/images/courses/cake/cake4.jpg"
+        }
+      ]
+    },
+    {
+      "site": "olae",
+      "folder": "olae/candle-cake",
+      "course": "4吋快樂蛋糕蠟燭｜蠟燭體驗系列",
+      "new_path": "olae/candle-cake/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/candle-cake/cover.jpg",
+      "role": "封面",
+      "size_bytes": 274041,
+      "sha256": "aa67f914b01c39da1c4daecccae2aead9e9c10ecdf801d5ad88d5510d7bf0dae",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/breakfast@main/cake1.jpg",
+          "raw_github_url": "https://raw.githubusercontent.com/hwanstainedglass-sys/breakfast/main/cake1.jpg",
+          "original_size_bytes": 1907234,
+          "test_site_path": "/images/courses/cake/cake1.jpg",
+          "test_site_repo": "jimmy12343721-design/olae-site-test@v4-text"
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/olae-site-test@v4-text",
+          "path": "/images/courses/cake/cake1.jpg"
+        },
+        {
+          "kind": "live_local_broken_file",
+          "path": "/workspace/hwan-site/live-2026-12-06/olae/images/courses/cake/cake1.jpg",
+          "size_bytes": 3433787,
+          "decodable": false,
+          "test_site_path": "/images/courses/cake/cake1.jpg",
+          "test_site_repo": "jimmy12343721-design/olae-site-test@v4-text"
+        }
+      ]
+    },
+    {
+      "site": "olae",
+      "folder": "olae/candle-holder",
+      "course": "花瓣燭台｜蠟燭體驗系列",
+      "new_path": "olae/candle-holder/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/candle-holder/02.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 152285,
+      "sha256": "ff3e4633222a02759fcbb65304f74b2c87c8886526188c3fccab4f9fe304644b",
+      "width": 1320,
+      "height": 1320,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/holder@main/holder2.jpg",
+          "raw_github_url": "https://raw.githubusercontent.com/hwanstainedglass-sys/holder/main/holder2.jpg",
+          "original_size_bytes": 367561,
+          "test_site_path": "/images/courses/holder/holder2.jpg",
+          "test_site_repo": "jimmy12343721-design/olae-site-test@v4-text"
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/olae-site-test@v4-text",
+          "path": "/images/courses/holder/holder2.jpg"
+        }
+      ]
+    },
+    {
+      "site": "olae",
+      "folder": "olae/candle-holder",
+      "course": "花瓣燭台｜蠟燭體驗系列",
+      "new_path": "olae/candle-holder/03.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/candle-holder/03.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 272483,
+      "sha256": "c1d153d6ef448471204bc8f8f552c3530b334960f888c0c4fd4890973d734435",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/holder@main/holder3.jpg",
+          "raw_github_url": "https://raw.githubusercontent.com/hwanstainedglass-sys/holder/main/holder3.jpg",
+          "original_size_bytes": 1418857,
+          "test_site_path": "/images/courses/holder/holder3.jpg",
+          "test_site_repo": "jimmy12343721-design/olae-site-test@v4-text"
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/olae-site-test@v4-text",
+          "path": "/images/courses/holder/holder3.jpg"
+        }
+      ]
+    },
+    {
+      "site": "olae",
+      "folder": "olae/candle-holder",
+      "course": "花瓣燭台｜蠟燭體驗系列",
+      "new_path": "olae/candle-holder/04.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/candle-holder/04.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 217513,
+      "sha256": "5d2e783561c0798d58a9662bbecd0f9664496001607c6c71132909501e706941",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/holder@main/holder4.jpg",
+          "raw_github_url": "https://raw.githubusercontent.com/hwanstainedglass-sys/holder/main/holder4.jpg",
+          "original_size_bytes": 571744,
+          "test_site_path": "/images/courses/holder/holder4.jpg",
+          "test_site_repo": "jimmy12343721-design/olae-site-test@v4-text"
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/olae-site-test@v4-text",
+          "path": "/images/courses/holder/holder4.jpg"
+        }
+      ]
+    },
+    {
+      "site": "olae",
+      "folder": "olae/candle-holder",
+      "course": "花瓣燭台｜蠟燭體驗系列",
+      "new_path": "olae/candle-holder/05.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/candle-holder/05.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 311378,
+      "sha256": "6a5fd6827e7ebd76ae33ea74d2c80bc68b31109297dd8d6f5c36356ddd2ddac7",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/holder@main/holder5.jpg",
+          "raw_github_url": "https://raw.githubusercontent.com/hwanstainedglass-sys/holder/main/holder5.jpg",
+          "original_size_bytes": 777274,
+          "test_site_path": "/images/courses/holder/holder5.jpg",
+          "test_site_repo": "jimmy12343721-design/olae-site-test@v4-text"
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/olae-site-test@v4-text",
+          "path": "/images/courses/holder/holder5.jpg"
+        }
+      ]
+    },
+    {
+      "site": "olae",
+      "folder": "olae/candle-holder",
+      "course": "花瓣燭台｜蠟燭體驗系列",
+      "new_path": "olae/candle-holder/06.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/candle-holder/06.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 359694,
+      "sha256": "967077dd0eb09984c55c2f6d45c65f698a744149fec6b8233ab322c22b7d2673",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/holder@main/holder6.jpg",
+          "raw_github_url": "https://raw.githubusercontent.com/hwanstainedglass-sys/holder/main/holder6.jpg",
+          "original_size_bytes": 2657082,
+          "test_site_path": "/images/courses/holder/holder6.jpg",
+          "test_site_repo": "jimmy12343721-design/olae-site-test@v4-text"
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/olae-site-test@v4-text",
+          "path": "/images/courses/holder/holder6.jpg"
+        }
+      ]
+    },
+    {
+      "site": "olae",
+      "folder": "olae/candle-holder",
+      "course": "花瓣燭台｜蠟燭體驗系列",
+      "new_path": "olae/candle-holder/07.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/candle-holder/07.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 276053,
+      "sha256": "8e764065c4320b503eca3e279caeeb3813195a02e0a2462c4e8ed50ad725af14",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/holder@main/holder7.jpg",
+          "raw_github_url": "https://raw.githubusercontent.com/hwanstainedglass-sys/holder/main/holder7.jpg",
+          "original_size_bytes": 731560,
+          "test_site_path": "/images/courses/holder/holder7.jpg",
+          "test_site_repo": "jimmy12343721-design/olae-site-test@v4-text"
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/olae-site-test@v4-text",
+          "path": "/images/courses/holder/holder7.jpg"
+        }
+      ]
+    },
+    {
+      "site": "olae",
+      "folder": "olae/candle-holder",
+      "course": "花瓣燭台｜蠟燭體驗系列",
+      "new_path": "olae/candle-holder/08.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/candle-holder/08.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 337392,
+      "sha256": "034ea0dc3b93a08e19a5dd53cfdb1a45aa22becf90c5c9c1725e2e288fa7c5a8",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/holder@main/holder8.jpg",
+          "raw_github_url": "https://raw.githubusercontent.com/hwanstainedglass-sys/holder/main/holder8.jpg",
+          "original_size_bytes": 2169834,
+          "test_site_path": "/images/courses/holder/holder8.jpg",
+          "test_site_repo": "jimmy12343721-design/olae-site-test@v4-text"
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/olae-site-test@v4-text",
+          "path": "/images/courses/holder/holder8.jpg"
+        }
+      ]
+    },
+    {
+      "site": "olae",
+      "folder": "olae/candle-holder",
+      "course": "花瓣燭台｜蠟燭體驗系列",
+      "new_path": "olae/candle-holder/09.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/candle-holder/09.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 285224,
+      "sha256": "b6d436ea9122ddcbe23f42cdd369cb0db768bd66e16587a946308ecb1ce7abfd",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/holder@main/holder9.jpg",
+          "raw_github_url": "https://raw.githubusercontent.com/hwanstainedglass-sys/holder/main/holder9.jpg",
+          "original_size_bytes": 1170774,
+          "test_site_path": "/images/courses/holder/holder9.jpg",
+          "test_site_repo": "jimmy12343721-design/olae-site-test@v4-text"
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/olae-site-test@v4-text",
+          "path": "/images/courses/holder/holder9.jpg"
+        }
+      ]
+    },
+    {
+      "site": "olae",
+      "folder": "olae/candle-holder",
+      "course": "花瓣燭台｜蠟燭體驗系列",
+      "new_path": "olae/candle-holder/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/candle-holder/cover.jpg",
+      "role": "封面",
+      "size_bytes": 258350,
+      "sha256": "249b060ee1965579c4e827e0732f66b3e26ad477bee936e53094c4f4ade375b4",
+      "width": 1320,
+      "height": 1320,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/holder@main/holder1.jpg",
+          "raw_github_url": "https://raw.githubusercontent.com/hwanstainedglass-sys/holder/main/holder1.jpg",
+          "original_size_bytes": 553032,
+          "test_site_path": "/images/courses/holder/holder1.jpg",
+          "test_site_repo": "jimmy12343721-design/olae-site-test@v4-text"
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/olae-site-test@v4-text",
+          "path": "/images/courses/holder/holder1.jpg"
+        },
+        {
+          "kind": "live_local_broken_file",
+          "path": "/workspace/hwan-site/live-2026-12-06/olae/images/courses/holder/holder1.jpg",
+          "size_bytes": 1012785,
+          "decodable": false,
+          "test_site_path": "/images/courses/holder/holder1.jpg",
+          "test_site_repo": "jimmy12343721-design/olae-site-test@v4-text"
+        }
+      ]
+    },
+    {
+      "site": "olae",
+      "folder": "olae/crayon",
+      "course": "陶瓷蠟筆彩繪｜藝品體驗系列",
+      "new_path": "olae/crayon/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/crayon/02.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 276482,
+      "sha256": "482ba01fe7e61603414e46c83526e7452d2925080ec8476f9e1c92b93eec51f7",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/crayon@main/crayon2.jpg",
+          "raw_github_url": "https://raw.githubusercontent.com/hwanstainedglass-sys/crayon/main/crayon2.jpg",
+          "original_size_bytes": 2327377,
+          "test_site_path": "/images/courses/crayon/crayon2.jpg",
+          "test_site_repo": "jimmy12343721-design/olae-site-test@v4-text"
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/olae-site-test@v4-text",
+          "path": "/images/courses/crayon/crayon2.jpg"
+        }
+      ]
+    },
+    {
+      "site": "olae",
+      "folder": "olae/crayon",
+      "course": "陶瓷蠟筆彩繪｜藝品體驗系列",
+      "new_path": "olae/crayon/03.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/crayon/03.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 181922,
+      "sha256": "296f84ec7d06fb608a58143d90a076cf25f30f79dc0016e86182eb55bb972ea3",
+      "width": 1320,
+      "height": 1320,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/crayon@main/crayon3.jpg",
+          "raw_github_url": "https://raw.githubusercontent.com/hwanstainedglass-sys/crayon/main/crayon3.jpg",
+          "original_size_bytes": 409672,
+          "test_site_path": "/images/courses/crayon/crayon3.jpg",
+          "test_site_repo": "jimmy12343721-design/olae-site-test@v4-text"
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/olae-site-test@v4-text",
+          "path": "/images/courses/crayon/crayon3.jpg"
+        }
+      ]
+    },
+    {
+      "site": "olae",
+      "folder": "olae/crayon",
+      "course": "陶瓷蠟筆彩繪｜藝品體驗系列",
+      "new_path": "olae/crayon/04.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/crayon/04.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 104816,
+      "sha256": "cf217bd9c0ca0cf375ab0f31fea00681a619d6e419f91d4ce1a34e66dc96e446",
+      "width": 1059,
+      "height": 1059,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/crayon@main/crayon4.jpg",
+          "raw_github_url": "https://raw.githubusercontent.com/hwanstainedglass-sys/crayon/main/crayon4.jpg",
+          "original_size_bytes": 242405,
+          "test_site_path": "/images/courses/crayon/crayon4.jpg",
+          "test_site_repo": "jimmy12343721-design/olae-site-test@v4-text"
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/olae-site-test@v4-text",
+          "path": "/images/courses/crayon/crayon4.jpg"
+        }
+      ]
+    },
+    {
+      "site": "olae",
+      "folder": "olae/crayon",
+      "course": "陶瓷蠟筆彩繪｜藝品體驗系列",
+      "new_path": "olae/crayon/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/crayon/cover.jpg",
+      "role": "封面",
+      "size_bytes": 222638,
+      "sha256": "45c09b7bf36333035815474b2fac78d3481a5f18a41cafacb31aa66dcc71abb8",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/crayon@main/crayon01.jpg",
+          "raw_github_url": "https://raw.githubusercontent.com/hwanstainedglass-sys/crayon/main/crayon01.jpg",
+          "original_size_bytes": 2546891,
+          "test_site_path": "/images/courses/crayon/crayon01.jpg",
+          "test_site_repo": "jimmy12343721-design/olae-site-test@v4-text"
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/olae-site-test@v4-text",
+          "path": "/images/courses/crayon/crayon01.jpg"
+        },
+        {
+          "kind": "live_local_broken_file",
+          "path": "/workspace/hwan-site/live-2026-12-06/olae/images/courses/crayon/crayon01.jpg",
+          "size_bytes": 3609758,
+          "decodable": false,
+          "test_site_path": "/images/courses/crayon/crayon01.jpg",
+          "test_site_repo": "jimmy12343721-design/olae-site-test@v4-text"
+        }
+      ]
+    },
+    {
+      "site": "olae",
+      "folder": "olae/moru-doll",
+      "course": "絨毛娃娃 Moru Doll｜藝品體驗系列",
+      "new_path": "olae/moru-doll/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/moru-doll/02.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 371581,
+      "sha256": "8413ec772a91b89d7ae23803cf9388185a5692718236067b48f886b76819e8b0",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/breakfast@main/baby2.jpg",
+          "raw_github_url": "https://raw.githubusercontent.com/hwanstainedglass-sys/breakfast/main/baby2.jpg",
+          "original_size_bytes": 2563082,
+          "test_site_path": "/images/courses/moru/baby2.jpg",
+          "test_site_repo": "jimmy12343721-design/olae-site-test@v4-text"
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/olae-site-test@v4-text",
+          "path": "/images/courses/moru/baby2.jpg"
+        }
+      ]
+    },
+    {
+      "site": "olae",
+      "folder": "olae/moru-doll",
+      "course": "絨毛娃娃 Moru Doll｜藝品體驗系列",
+      "new_path": "olae/moru-doll/03.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/moru-doll/03.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 181170,
+      "sha256": "18cc941f0ee2114f5c04bc454a9b3aeb9123ffc54f7fa84459965db5e45cf617",
+      "width": 1222,
+      "height": 1222,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/breakfast@main/baby3.jpg",
+          "raw_github_url": "https://raw.githubusercontent.com/hwanstainedglass-sys/breakfast/main/baby3.jpg",
+          "original_size_bytes": 380455,
+          "test_site_path": "/images/courses/moru/baby3.jpg",
+          "test_site_repo": "jimmy12343721-design/olae-site-test@v4-text"
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/olae-site-test@v4-text",
+          "path": "/images/courses/moru/baby3.jpg"
+        }
+      ]
+    },
+    {
+      "site": "olae",
+      "folder": "olae/moru-doll",
+      "course": "絨毛娃娃 Moru Doll｜藝品體驗系列",
+      "new_path": "olae/moru-doll/04.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/moru-doll/04.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 270906,
+      "sha256": "252dcefe137470411437104a3751db380f42f96f5239254f6c1ccac66a6990dd",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/breakfast@main/baby4.jpg",
+          "raw_github_url": "https://raw.githubusercontent.com/hwanstainedglass-sys/breakfast/main/baby4.jpg",
+          "original_size_bytes": 617637,
+          "test_site_path": "/images/courses/moru/baby4.jpg",
+          "test_site_repo": "jimmy12343721-design/olae-site-test@v4-text"
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/olae-site-test@v4-text",
+          "path": "/images/courses/moru/baby4.jpg"
+        }
+      ]
+    },
+    {
+      "site": "olae",
+      "folder": "olae/moru-doll",
+      "course": "絨毛娃娃 Moru Doll｜藝品體驗系列",
+      "new_path": "olae/moru-doll/05.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/moru-doll/05.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 343257,
+      "sha256": "4159fca529f0334b6b6d342b607ac8d518054a5d397aae54be1973eb69f6bff3",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/breakfast@main/%20baby5.jpg",
+          "raw_github_url": "https://raw.githubusercontent.com/hwanstainedglass-sys/breakfast/main/%20baby5.jpg",
+          "original_size_bytes": 2136761,
+          "test_site_path": "/images/courses/moru/baby5.jpg",
+          "test_site_repo": "jimmy12343721-design/olae-site-test@v4-text"
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/olae-site-test@v4-text",
+          "path": "/images/courses/moru/baby5.jpg"
+        }
+      ]
+    },
+    {
+      "site": "olae",
+      "folder": "olae/moru-doll",
+      "course": "絨毛娃娃 Moru Doll｜藝品體驗系列",
+      "new_path": "olae/moru-doll/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/moru-doll/cover.jpg",
+      "role": "封面",
+      "size_bytes": 182061,
+      "sha256": "84561dabe2e592739fec67c6f67e6679f569a673ef417c29923f0540448e8f56",
+      "width": 1320,
+      "height": 1320,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/breakfast@main/baby1.jpg",
+          "raw_github_url": "https://raw.githubusercontent.com/hwanstainedglass-sys/breakfast/main/baby1.jpg",
+          "original_size_bytes": 417751,
+          "test_site_path": "/images/courses/moru/baby1.jpg",
+          "test_site_repo": "jimmy12343721-design/olae-site-test@v4-text"
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/olae-site-test@v4-text",
+          "path": "/images/courses/moru/baby1.jpg"
+        },
+        {
+          "kind": "live_local_broken_file",
+          "path": "/workspace/hwan-site/live-2026-12-06/olae/images/courses/moru/baby1.jpg",
+          "size_bytes": 755457,
+          "decodable": false,
+          "test_site_path": "/images/courses/moru/baby1.jpg",
+          "test_site_repo": "jimmy12343721-design/olae-site-test@v4-text"
+        }
+      ]
+    },
+    {
+      "site": "olae",
+      "folder": "olae/perfume",
+      "course": "淡香水調製 (30ml)｜調香體驗系列",
+      "new_path": "olae/perfume/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/perfume/02.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 294272,
+      "sha256": "53b9a306ae566e95dd8e3c71a4d009ed24798e046cde4eead6a7e80fc565c101",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/perfume@main/perfume2.jpg",
+          "raw_github_url": "https://raw.githubusercontent.com/hwanstainedglass-sys/perfume/main/perfume2.jpg",
+          "original_size_bytes": 2279458,
+          "test_site_path": "/images/courses/perfume/perfume2.jpg",
+          "test_site_repo": "jimmy12343721-design/olae-site-test@v4-text"
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/olae-site-test@v4-text",
+          "path": "/images/courses/perfume/perfume2.jpg"
+        }
+      ]
+    },
+    {
+      "site": "olae",
+      "folder": "olae/perfume",
+      "course": "淡香水調製 (30ml)｜調香體驗系列",
+      "new_path": "olae/perfume/03.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/perfume/03.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 134395,
+      "sha256": "fdbf324b8e8e6d790f9e42f9462d2cbee81c421a736b0a6a4a582adf8470cfbc",
+      "width": 984,
+      "height": 984,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/perfume@main/perfume3.jpg",
+          "raw_github_url": "https://raw.githubusercontent.com/hwanstainedglass-sys/perfume/main/perfume3.jpg",
+          "original_size_bytes": 321655,
+          "test_site_path": "/images/courses/perfume/perfume3.jpg",
+          "test_site_repo": "jimmy12343721-design/olae-site-test@v4-text"
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/olae-site-test@v4-text",
+          "path": "/images/courses/perfume/perfume3.jpg"
+        }
+      ]
+    },
+    {
+      "site": "olae",
+      "folder": "olae/perfume",
+      "course": "淡香水調製 (30ml)｜調香體驗系列",
+      "new_path": "olae/perfume/04.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/perfume/04.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 157901,
+      "sha256": "01e96c9955de1034001c7fe063ec5516557efe1d159474954f1e303b31b03ace",
+      "width": 1320,
+      "height": 1320,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/perfume@main/perfume4.jpg",
+          "raw_github_url": "https://raw.githubusercontent.com/hwanstainedglass-sys/perfume/main/perfume4.jpg",
+          "original_size_bytes": 389334,
+          "test_site_path": "/images/courses/perfume/perfume4.jpg",
+          "test_site_repo": "jimmy12343721-design/olae-site-test@v4-text"
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/olae-site-test@v4-text",
+          "path": "/images/courses/perfume/perfume4.jpg"
+        }
+      ]
+    },
+    {
+      "site": "olae",
+      "folder": "olae/perfume",
+      "course": "淡香水調製 (30ml)｜調香體驗系列",
+      "new_path": "olae/perfume/05.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/perfume/05.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 136753,
+      "sha256": "0ac208ccdc4732ca143ca7dc49ccefaba92af22ef7e66ca9e66fe9907410b2a6",
+      "width": 1312,
+      "height": 1312,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/perfume@main/perfume5.jpg",
+          "raw_github_url": "https://raw.githubusercontent.com/hwanstainedglass-sys/perfume/main/perfume5.jpg",
+          "original_size_bytes": 320316,
+          "test_site_path": "/images/courses/perfume/perfume5.jpg",
+          "test_site_repo": "jimmy12343721-design/olae-site-test@v4-text"
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/olae-site-test@v4-text",
+          "path": "/images/courses/perfume/perfume5.jpg"
+        }
+      ]
+    },
+    {
+      "site": "olae",
+      "folder": "olae/perfume",
+      "course": "淡香水調製 (30ml)｜調香體驗系列",
+      "new_path": "olae/perfume/06.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/perfume/06.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 178723,
+      "sha256": "863ca4821c3792aac139edfb2b6ff6ea51c7edc14d470dce44b7f2ca14f6c7e2",
+      "width": 1271,
+      "height": 1271,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/perfume@main/perfume6.jpg",
+          "raw_github_url": "https://raw.githubusercontent.com/hwanstainedglass-sys/perfume/main/perfume6.jpg",
+          "original_size_bytes": 383135,
+          "test_site_path": "/images/courses/perfume/perfume6.jpg",
+          "test_site_repo": "jimmy12343721-design/olae-site-test@v4-text"
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/olae-site-test@v4-text",
+          "path": "/images/courses/perfume/perfume6.jpg"
+        }
+      ]
+    },
+    {
+      "site": "olae",
+      "folder": "olae/perfume",
+      "course": "淡香水調製 (30ml)｜調香體驗系列",
+      "new_path": "olae/perfume/07.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/perfume/07.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 230749,
+      "sha256": "e970cb1dd1c44f09d170a9b02307d6fd9b40ce5ad5b4c892f0f6cbe15396d851",
+      "width": 1320,
+      "height": 1320,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/perfume@main/perfume7.jpg",
+          "raw_github_url": "https://raw.githubusercontent.com/hwanstainedglass-sys/perfume/main/perfume7.jpg",
+          "original_size_bytes": 457774,
+          "test_site_path": "/images/courses/perfume/perfume7.jpg",
+          "test_site_repo": "jimmy12343721-design/olae-site-test@v4-text"
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/olae-site-test@v4-text",
+          "path": "/images/courses/perfume/perfume7.jpg"
+        }
+      ]
+    },
+    {
+      "site": "olae",
+      "folder": "olae/perfume",
+      "course": "淡香水調製 (30ml)｜調香體驗系列",
+      "new_path": "olae/perfume/08.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/perfume/08.jpg",
+      "role": "作品圖／款式圖",
+      "size_bytes": 282283,
+      "sha256": "5b7519e55b326249c0a740bd443c99ead88612308e96ccc9dfe0fa015cd98e3b",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/perfume@main/perfume8.jpg",
+          "raw_github_url": "https://raw.githubusercontent.com/hwanstainedglass-sys/perfume/main/perfume8.jpg",
+          "original_size_bytes": 922365,
+          "test_site_path": "/images/courses/perfume/perfume8.jpg",
+          "test_site_repo": "jimmy12343721-design/olae-site-test@v4-text"
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/olae-site-test@v4-text",
+          "path": "/images/courses/perfume/perfume8.jpg"
+        }
+      ]
+    },
+    {
+      "site": "olae",
+      "folder": "olae/perfume",
+      "course": "淡香水調製 (30ml)｜調香體驗系列",
+      "new_path": "olae/perfume/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/perfume/cover.jpg",
+      "role": "封面",
+      "size_bytes": 425281,
+      "sha256": "705636e7df5546d9cf592aaf9b7dd1a8d4753001ed65b8b1df4a9a55f02eed7e",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "sources": [
+        {
+          "kind": "live_old_url",
+          "url": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/perfume@main/perfume1.jpg",
+          "raw_github_url": "https://raw.githubusercontent.com/hwanstainedglass-sys/perfume/main/perfume1.jpg",
+          "original_size_bytes": 2882509,
+          "test_site_path": "/images/courses/perfume/perfume1.jpg",
+          "test_site_repo": "jimmy12343721-design/olae-site-test@v4-text"
+        },
+        {
+          "kind": "test_site_image",
+          "repo": "jimmy12343721-design/olae-site-test@v4-text",
+          "path": "/images/courses/perfume/perfume1.jpg"
+        },
+        {
+          "kind": "live_local_broken_file",
+          "path": "/workspace/hwan-site/live-2026-12-06/olae/images/courses/perfume/perfume1.jpg",
+          "size_bytes": 3839153,
+          "decodable": false,
+          "test_site_path": "/images/courses/perfume/perfume1.jpg",
+          "test_site_repo": "jimmy12343721-design/olae-site-test@v4-text"
+        }
+      ]
+    },
+    {
+      "site": "shared",
+      "folder": "shared",
+      "course": "三站共用網站圖示 favicon",
+      "new_path": "shared/favicon.ico",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/shared/favicon.ico",
+      "role": "網站圖示",
+      "size_bytes": 15086,
+      "sha256": "fe59cf8ac9690f0fb7e83812d794831aeb46f21967a2831d853db7cfccbd6b38",
+      "width": 48,
+      "height": 48,
+      "format": "ICO",
+      "sources": [
+        {
+          "kind": "live_favicon",
+          "site": "homepage",
+          "url": "https://olaehwantw.netlify.app/favicon.ico",
+          "local_path": "/workspace/hwan-site/live-2026-12-06/homepage/favicon.ico"
+        },
+        {
+          "kind": "live_favicon",
+          "site": "olae",
+          "url": "https://olae.netlify.app/favicon.ico",
+          "local_path": "/workspace/hwan-site/live-2026-12-06/olae/favicon.ico"
+        },
+        {
+          "kind": "live_favicon",
+          "site": "hwan",
+          "url": "https://hwan-tw.netlify.app/favicon.ico",
+          "local_path": "/workspace/hwan-site/live-2026-12-06/hwan/favicon.ico"
+        }
+      ]
+    }
+  ],
+  "mappings": [
+    {
+      "site": "olae",
+      "course_id": "c_perfume_1",
+      "course_title": "淡香水調製 (30ml)",
+      "section": "課程介紹／作品輪播",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/perfume@main/perfume1.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/courses/perfume/perfume1.jpg",
+      "new_path": "olae/perfume/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/perfume/cover.jpg"
+    },
+    {
+      "site": "olae",
+      "course_id": "c_perfume_1",
+      "course_title": "淡香水調製 (30ml)",
+      "section": "課程介紹／作品輪播",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/perfume@main/perfume2.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/courses/perfume/perfume2.jpg",
+      "new_path": "olae/perfume/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/perfume/02.jpg"
+    },
+    {
+      "site": "olae",
+      "course_id": "c_perfume_1",
+      "course_title": "淡香水調製 (30ml)",
+      "section": "課程介紹／作品輪播",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/perfume@main/perfume3.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/courses/perfume/perfume3.jpg",
+      "new_path": "olae/perfume/03.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/perfume/03.jpg"
+    },
+    {
+      "site": "olae",
+      "course_id": "c_perfume_1",
+      "course_title": "淡香水調製 (30ml)",
+      "section": "課程介紹／作品輪播",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/perfume@main/perfume4.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/courses/perfume/perfume4.jpg",
+      "new_path": "olae/perfume/04.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/perfume/04.jpg"
+    },
+    {
+      "site": "olae",
+      "course_id": "c_perfume_1",
+      "course_title": "淡香水調製 (30ml)",
+      "section": "課程介紹／作品輪播",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/perfume@main/perfume5.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/courses/perfume/perfume5.jpg",
+      "new_path": "olae/perfume/05.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/perfume/05.jpg"
+    },
+    {
+      "site": "olae",
+      "course_id": "c_perfume_1",
+      "course_title": "淡香水調製 (30ml)",
+      "section": "課程介紹／作品輪播",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/perfume@main/perfume6.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/courses/perfume/perfume6.jpg",
+      "new_path": "olae/perfume/06.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/perfume/06.jpg"
+    },
+    {
+      "site": "olae",
+      "course_id": "c_perfume_1",
+      "course_title": "淡香水調製 (30ml)",
+      "section": "課程介紹／作品輪播",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/perfume@main/perfume7.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/courses/perfume/perfume7.jpg",
+      "new_path": "olae/perfume/07.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/perfume/07.jpg"
+    },
+    {
+      "site": "olae",
+      "course_id": "c_perfume_1",
+      "course_title": "淡香水調製 (30ml)",
+      "section": "課程介紹／作品輪播",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/perfume@main/perfume8.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/courses/perfume/perfume8.jpg",
+      "new_path": "olae/perfume/08.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/perfume/08.jpg"
+    },
+    {
+      "site": "olae",
+      "course_id": "c_20",
+      "course_title": "陶瓷蠟筆彩繪",
+      "section": "課程介紹／作品輪播",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/crayon@main/crayon01.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/courses/crayon/crayon01.jpg",
+      "new_path": "olae/crayon/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/crayon/cover.jpg"
+    },
+    {
+      "site": "olae",
+      "course_id": "c_20",
+      "course_title": "陶瓷蠟筆彩繪",
+      "section": "課程介紹／作品輪播",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/crayon@main/crayon2.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/courses/crayon/crayon2.jpg",
+      "new_path": "olae/crayon/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/crayon/02.jpg"
+    },
+    {
+      "site": "olae",
+      "course_id": "c_20",
+      "course_title": "陶瓷蠟筆彩繪",
+      "section": "課程介紹／作品輪播",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/crayon@main/crayon3.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/courses/crayon/crayon3.jpg",
+      "new_path": "olae/crayon/03.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/crayon/03.jpg"
+    },
+    {
+      "site": "olae",
+      "course_id": "c_20",
+      "course_title": "陶瓷蠟筆彩繪",
+      "section": "課程介紹／作品輪播",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/crayon@main/crayon4.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/courses/crayon/crayon4.jpg",
+      "new_path": "olae/crayon/04.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/crayon/04.jpg"
+    },
+    {
+      "site": "olae",
+      "course_id": "c_moru_doll",
+      "course_title": "絨毛娃娃 Moru Doll",
+      "section": "課程介紹／作品輪播",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/breakfast@main/baby1.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/courses/moru/baby1.jpg",
+      "new_path": "olae/moru-doll/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/moru-doll/cover.jpg"
+    },
+    {
+      "site": "olae",
+      "course_id": "c_moru_doll",
+      "course_title": "絨毛娃娃 Moru Doll",
+      "section": "課程介紹／作品輪播",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/breakfast@main/baby2.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/courses/moru/baby2.jpg",
+      "new_path": "olae/moru-doll/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/moru-doll/02.jpg"
+    },
+    {
+      "site": "olae",
+      "course_id": "c_moru_doll",
+      "course_title": "絨毛娃娃 Moru Doll",
+      "section": "課程介紹／作品輪播",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/breakfast@main/baby3.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/courses/moru/baby3.jpg",
+      "new_path": "olae/moru-doll/03.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/moru-doll/03.jpg"
+    },
+    {
+      "site": "olae",
+      "course_id": "c_moru_doll",
+      "course_title": "絨毛娃娃 Moru Doll",
+      "section": "課程介紹／作品輪播",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/breakfast@main/baby4.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/courses/moru/baby4.jpg",
+      "new_path": "olae/moru-doll/04.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/moru-doll/04.jpg"
+    },
+    {
+      "site": "olae",
+      "course_id": "c_moru_doll",
+      "course_title": "絨毛娃娃 Moru Doll",
+      "section": "課程介紹／作品輪播",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/breakfast@main/%20baby5.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/courses/moru/baby5.jpg",
+      "new_path": "olae/moru-doll/05.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/moru-doll/05.jpg"
+    },
+    {
+      "site": "olae",
+      "course_id": "c_candle_petal",
+      "course_title": "花瓣燭台",
+      "section": "課程介紹／作品輪播",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/holder@main/holder1.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/courses/holder/holder1.jpg",
+      "new_path": "olae/candle-holder/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/candle-holder/cover.jpg"
+    },
+    {
+      "site": "olae",
+      "course_id": "c_candle_petal",
+      "course_title": "花瓣燭台",
+      "section": "課程介紹／作品輪播",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/holder@main/holder2.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/courses/holder/holder2.jpg",
+      "new_path": "olae/candle-holder/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/candle-holder/02.jpg"
+    },
+    {
+      "site": "olae",
+      "course_id": "c_candle_petal",
+      "course_title": "花瓣燭台",
+      "section": "課程介紹／作品輪播",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/holder@main/holder3.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/courses/holder/holder3.jpg",
+      "new_path": "olae/candle-holder/03.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/candle-holder/03.jpg"
+    },
+    {
+      "site": "olae",
+      "course_id": "c_candle_petal",
+      "course_title": "花瓣燭台",
+      "section": "課程介紹／作品輪播",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/holder@main/holder4.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/courses/holder/holder4.jpg",
+      "new_path": "olae/candle-holder/04.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/candle-holder/04.jpg"
+    },
+    {
+      "site": "olae",
+      "course_id": "c_candle_petal",
+      "course_title": "花瓣燭台",
+      "section": "課程介紹／作品輪播",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/holder@main/holder5.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/courses/holder/holder5.jpg",
+      "new_path": "olae/candle-holder/05.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/candle-holder/05.jpg"
+    },
+    {
+      "site": "olae",
+      "course_id": "c_candle_petal",
+      "course_title": "花瓣燭台",
+      "section": "課程介紹／作品輪播",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/holder@main/holder6.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/courses/holder/holder6.jpg",
+      "new_path": "olae/candle-holder/06.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/candle-holder/06.jpg"
+    },
+    {
+      "site": "olae",
+      "course_id": "c_candle_petal",
+      "course_title": "花瓣燭台",
+      "section": "課程介紹／作品輪播",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/holder@main/holder7.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/courses/holder/holder7.jpg",
+      "new_path": "olae/candle-holder/07.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/candle-holder/07.jpg"
+    },
+    {
+      "site": "olae",
+      "course_id": "c_candle_petal",
+      "course_title": "花瓣燭台",
+      "section": "課程介紹／作品輪播",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/holder@main/holder8.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/courses/holder/holder8.jpg",
+      "new_path": "olae/candle-holder/08.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/candle-holder/08.jpg"
+    },
+    {
+      "site": "olae",
+      "course_id": "c_candle_petal",
+      "course_title": "花瓣燭台",
+      "section": "課程介紹／作品輪播",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/holder@main/holder9.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/courses/holder/holder9.jpg",
+      "new_path": "olae/candle-holder/09.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/candle-holder/09.jpg"
+    },
+    {
+      "site": "olae",
+      "course_id": "c_candle_breakfast",
+      "course_title": "早餐組合蠟燭",
+      "section": "課程介紹／作品輪播",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/breakfast@main/breakfast1.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/courses/breakfast/breakfast1.jpg",
+      "new_path": "olae/candle-breakfast/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/candle-breakfast/cover.jpg"
+    },
+    {
+      "site": "olae",
+      "course_id": "c_candle_breakfast",
+      "course_title": "早餐組合蠟燭",
+      "section": "課程介紹／作品輪播",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/breakfast@main/breakfast2.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/courses/breakfast/breakfast2.jpg",
+      "new_path": "olae/candle-breakfast/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/candle-breakfast/02.jpg"
+    },
+    {
+      "site": "olae",
+      "course_id": "c_candle_breakfast",
+      "course_title": "早餐組合蠟燭",
+      "section": "課程介紹／作品輪播",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/breakfast@main/breakfast3.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/courses/breakfast/breakfast3.jpg",
+      "new_path": "olae/candle-breakfast/03.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/candle-breakfast/03.jpg"
+    },
+    {
+      "site": "olae",
+      "course_id": "c_candle_tea",
+      "course_title": "下午茶組合蠟燭",
+      "section": "課程介紹／作品輪播",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/afternoon-tea@main/afternoon%20tea1.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/courses/afternoon-tea/afternoon_tea1.jpg",
+      "new_path": "olae/candle-afternoon-tea/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/candle-afternoon-tea/cover.jpg"
+    },
+    {
+      "site": "olae",
+      "course_id": "c_candle_tea",
+      "course_title": "下午茶組合蠟燭",
+      "section": "課程介紹／作品輪播",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/afternoon-tea@main/afternoon%20tea2.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/courses/afternoon-tea/afternoon_tea2.jpg",
+      "new_path": "olae/candle-afternoon-tea/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/candle-afternoon-tea/02.jpg"
+    },
+    {
+      "site": "olae",
+      "course_id": "c_candle_tea",
+      "course_title": "下午茶組合蠟燭",
+      "section": "課程介紹／作品輪播",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/afternoon-tea@main/afternoon%20tea3.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/courses/afternoon-tea/afternoon_tea3.jpg",
+      "new_path": "olae/candle-afternoon-tea/03.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/candle-afternoon-tea/03.jpg"
+    },
+    {
+      "site": "olae",
+      "course_id": "c_candle_tea",
+      "course_title": "下午茶組合蠟燭",
+      "section": "課程介紹／作品輪播",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/afternoon-tea@main/afternoon%20tea4.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/courses/afternoon-tea/afternoon_tea4.jpg",
+      "new_path": "olae/candle-afternoon-tea/04.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/candle-afternoon-tea/04.jpg"
+    },
+    {
+      "site": "olae",
+      "course_id": "c_candle_cake",
+      "course_title": "4吋快樂蛋糕蠟燭",
+      "section": "課程介紹／作品輪播",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/breakfast@main/cake1.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/courses/cake/cake1.jpg",
+      "new_path": "olae/candle-cake/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/candle-cake/cover.jpg"
+    },
+    {
+      "site": "olae",
+      "course_id": "c_candle_cake",
+      "course_title": "4吋快樂蛋糕蠟燭",
+      "section": "課程介紹／作品輪播",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/breakfast@main/cake2.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/courses/cake/cake2.jpg",
+      "new_path": "olae/candle-cake/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/candle-cake/02.jpg"
+    },
+    {
+      "site": "olae",
+      "course_id": "c_candle_cake",
+      "course_title": "4吋快樂蛋糕蠟燭",
+      "section": "課程介紹／作品輪播",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/breakfast@main/cake3.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/courses/cake/cake3.jpg",
+      "new_path": "olae/candle-cake/03.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/candle-cake/03.jpg"
+    },
+    {
+      "site": "olae",
+      "course_id": "c_candle_cake",
+      "course_title": "4吋快樂蛋糕蠟燭",
+      "section": "課程介紹／作品輪播",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/breakfast@main/cake4.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/courses/cake/cake4.jpg",
+      "new_path": "olae/candle-cake/04.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/candle-cake/04.jpg"
+    },
+    {
+      "site": "olae",
+      "course_id": "c_perfume_1",
+      "course_title": "淡香水調製 (30ml)",
+      "section": "預約頁款式卡片（正式站本地壞檔）",
+      "old_ref": "/images/courses/perfume/perfume1.jpg",
+      "old_ref_kind": "正式站本地路徑（檔案已損壞，無法解碼）",
+      "test_site_path": "/images/courses/perfume/perfume1.jpg",
+      "new_path": "olae/perfume/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/perfume/cover.jpg",
+      "note": "正式站此本地封面檔為損壞檔（位元組被 UTF-8 取代字元破壞），新圖庫改用測試站已壓縮的正常版本"
+    },
+    {
+      "site": "olae",
+      "course_id": "c_20",
+      "course_title": "陶瓷蠟筆彩繪",
+      "section": "預約頁款式卡片（正式站本地壞檔）",
+      "old_ref": "/images/courses/crayon/crayon01.jpg",
+      "old_ref_kind": "正式站本地路徑（檔案已損壞，無法解碼）",
+      "test_site_path": "/images/courses/crayon/crayon01.jpg",
+      "new_path": "olae/crayon/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/crayon/cover.jpg",
+      "note": "正式站此本地封面檔為損壞檔（位元組被 UTF-8 取代字元破壞），新圖庫改用測試站已壓縮的正常版本"
+    },
+    {
+      "site": "olae",
+      "course_id": "c_moru_doll",
+      "course_title": "絨毛娃娃 Moru Doll",
+      "section": "預約頁款式卡片（正式站本地壞檔）",
+      "old_ref": "/images/courses/moru/baby1.jpg",
+      "old_ref_kind": "正式站本地路徑（檔案已損壞，無法解碼）",
+      "test_site_path": "/images/courses/moru/baby1.jpg",
+      "new_path": "olae/moru-doll/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/moru-doll/cover.jpg",
+      "note": "正式站此本地封面檔為損壞檔（位元組被 UTF-8 取代字元破壞），新圖庫改用測試站已壓縮的正常版本"
+    },
+    {
+      "site": "olae",
+      "course_id": "c_candle_petal",
+      "course_title": "花瓣燭台",
+      "section": "預約頁款式卡片（正式站本地壞檔）",
+      "old_ref": "/images/courses/holder/holder1.jpg",
+      "old_ref_kind": "正式站本地路徑（檔案已損壞，無法解碼）",
+      "test_site_path": "/images/courses/holder/holder1.jpg",
+      "new_path": "olae/candle-holder/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/candle-holder/cover.jpg",
+      "note": "正式站此本地封面檔為損壞檔（位元組被 UTF-8 取代字元破壞），新圖庫改用測試站已壓縮的正常版本"
+    },
+    {
+      "site": "olae",
+      "course_id": "c_candle_breakfast",
+      "course_title": "早餐組合蠟燭",
+      "section": "預約頁款式卡片（正式站本地壞檔）",
+      "old_ref": "/images/courses/breakfast/breakfast1.jpg",
+      "old_ref_kind": "正式站本地路徑（檔案已損壞，無法解碼）",
+      "test_site_path": "/images/courses/breakfast/breakfast1.jpg",
+      "new_path": "olae/candle-breakfast/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/candle-breakfast/cover.jpg",
+      "note": "正式站此本地封面檔為損壞檔（位元組被 UTF-8 取代字元破壞），新圖庫改用測試站已壓縮的正常版本"
+    },
+    {
+      "site": "olae",
+      "course_id": "c_candle_tea",
+      "course_title": "下午茶組合蠟燭",
+      "section": "預約頁款式卡片（正式站本地壞檔）",
+      "old_ref": "/images/courses/afternoon-tea/afternoon_tea1.jpg",
+      "old_ref_kind": "正式站本地路徑（檔案已損壞，無法解碼）",
+      "test_site_path": "/images/courses/afternoon-tea/afternoon_tea1.jpg",
+      "new_path": "olae/candle-afternoon-tea/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/candle-afternoon-tea/cover.jpg",
+      "note": "正式站此本地封面檔為損壞檔（位元組被 UTF-8 取代字元破壞），新圖庫改用測試站已壓縮的正常版本"
+    },
+    {
+      "site": "olae",
+      "course_id": "c_candle_cake",
+      "course_title": "4吋快樂蛋糕蠟燭",
+      "section": "預約頁款式卡片（正式站本地壞檔）",
+      "old_ref": "/images/courses/cake/cake1.jpg",
+      "old_ref_kind": "正式站本地路徑（檔案已損壞，無法解碼）",
+      "test_site_path": "/images/courses/cake/cake1.jpg",
+      "new_path": "olae/candle-cake/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/olae/candle-cake/cover.jpg",
+      "note": "正式站此本地封面檔為損壞檔（位元組被 UTF-8 取代字元破壞），新圖庫改用測試站已壓縮的正常版本"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_20",
+      "course_title": "陶瓷蠟筆彩繪",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/crayon@main/crayon01.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/crayon/crayon-01.jpg",
+      "new_path": "hwan/crayon/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/crayon/cover.jpg",
+      "old_ref_repo_path": "crayon/crayon01.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_20",
+      "course_title": "陶瓷蠟筆彩繪",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/crayon@main/crayon2.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/crayon/crayon-2.jpg",
+      "new_path": "hwan/crayon/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/crayon/02.jpg",
+      "old_ref_repo_path": "crayon/crayon2.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_20",
+      "course_title": "陶瓷蠟筆彩繪",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/crayon@main/crayon3.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/crayon/crayon-3.jpg",
+      "new_path": "hwan/crayon/03.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/crayon/03.jpg",
+      "old_ref_repo_path": "crayon/crayon3.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_20",
+      "course_title": "陶瓷蠟筆彩繪",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/crayon@main/crayon4.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/crayon/crayon-4.jpg",
+      "new_path": "hwan/crayon/04.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/crayon/04.jpg",
+      "old_ref_repo_path": "crayon/crayon4.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_2",
+      "course_title": "玻璃小吊飾",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/hwan-Hanging-ornament@main/hanging-ornament01.JPG",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/hwan-hanging-ornament/hanging-ornament-01.jpg",
+      "new_path": "hwan/hanging-ornament/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/hanging-ornament/cover.jpg",
+      "old_ref_repo_path": "hwan-Hanging-ornament/hanging-ornament01.JPG"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_2",
+      "course_title": "玻璃小吊飾",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/hwan-Hanging-ornament@main/hanging-ornament02.JPG",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/hwan-hanging-ornament/hanging-ornament-02.jpg",
+      "new_path": "hwan/hanging-ornament/gallery-02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/hanging-ornament/gallery-02.jpg",
+      "old_ref_repo_path": "hwan-Hanging-ornament/hanging-ornament02.JPG"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_2",
+      "course_title": "玻璃小吊飾",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/hwan-Hanging-ornament@main/hanging-ornament05.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/hwan-hanging-ornament/hanging-ornament-05.jpg",
+      "new_path": "hwan/hanging-ornament/gallery-03.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/hanging-ornament/gallery-03.jpg",
+      "old_ref_repo_path": "hwan-Hanging-ornament/hanging-ornament05.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_2",
+      "course_title": "玻璃小吊飾",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/hwan-Hanging-ornament@main/hanging-ornament06.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/hwan-hanging-ornament/hanging-ornament-06.jpg",
+      "new_path": "hwan/hanging-ornament/gallery-04.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/hanging-ornament/gallery-04.jpg",
+      "old_ref_repo_path": "hwan-Hanging-ornament/hanging-ornament06.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_2",
+      "course_title": "玻璃小吊飾",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/hwan-Hanging-ornament@main/hanging-ornament07.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/hwan-hanging-ornament/hanging-ornament-07.jpg",
+      "new_path": "hwan/hanging-ornament/gallery-05.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/hanging-ornament/gallery-05.jpg",
+      "old_ref_repo_path": "hwan-Hanging-ornament/hanging-ornament07.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_4",
+      "course_title": "中蝴蝶 ①",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Medium-sized-ornament@main/medium-sized%20butterfly01.JPG",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/medium-sized-ornament/medium-sized-butterfly-01.jpg",
+      "new_path": "hwan/medium-butterfly-1/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/medium-butterfly-1/cover.jpg",
+      "old_ref_repo_path": "Medium-sized-ornament/medium-sized butterfly01.JPG"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_4",
+      "course_title": "中蝴蝶 ①",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Medium-sized-ornament@main/medium-sized%20butterfly02.JPG",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/medium-sized-ornament/medium-sized-butterfly-02.jpg",
+      "new_path": "hwan/medium-butterfly-1/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/medium-butterfly-1/02.jpg",
+      "old_ref_repo_path": "Medium-sized-ornament/medium-sized butterfly02.JPG"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_4_2",
+      "course_title": "中蝴蝶 ②",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Medium-sized-ornament@main/medium-sized%20butterfly-2-01.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/medium-sized-ornament/medium-sized-butterfly-2-01.jpg",
+      "new_path": "hwan/medium-butterfly-2/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/medium-butterfly-2/cover.jpg",
+      "old_ref_repo_path": "Medium-sized-ornament/medium-sized butterfly-2-01.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_4_2",
+      "course_title": "中蝴蝶 ②",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Medium-sized-ornament@main/medium-sized%20butterfly-2-02.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/medium-sized-ornament/medium-sized-butterfly-2-02.jpg",
+      "new_path": "hwan/medium-butterfly-2/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/medium-butterfly-2/02.jpg",
+      "old_ref_repo_path": "Medium-sized-ornament/medium-sized butterfly-2-02.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_4_3",
+      "course_title": "紙鶴掛飾",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Medium-sized-ornament@main/Paper%20crane01.JPG",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/medium-sized-ornament/paper-crane-01.jpg",
+      "new_path": "hwan/paper-crane/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/paper-crane/cover.jpg",
+      "old_ref_repo_path": "Medium-sized-ornament/Paper crane01.JPG"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_4_3",
+      "course_title": "紙鶴掛飾",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Medium-sized-ornament@main/Paper%20crane02.JPG",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/medium-sized-ornament/paper-crane-02.jpg",
+      "new_path": "hwan/paper-crane/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/paper-crane/02.jpg",
+      "old_ref_repo_path": "Medium-sized-ornament/Paper crane02.JPG"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_4_4",
+      "course_title": "龜背芋掛飾",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Medium-sized-ornament@main/Tortoise%20Shell%20Taro01.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/medium-sized-ornament/tortoise-shell-taro-01.jpg",
+      "new_path": "hwan/monstera/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/monstera/cover.jpg",
+      "old_ref_repo_path": "Medium-sized-ornament/Tortoise Shell Taro01.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_4_4",
+      "course_title": "龜背芋掛飾",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Medium-sized-ornament@main/Tortoise%20Shell%20Taro02.JPG",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/medium-sized-ornament/tortoise-shell-taro-02.jpg",
+      "new_path": "hwan/monstera/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/monstera/02.jpg",
+      "old_ref_repo_path": "Medium-sized-ornament/Tortoise Shell Taro02.JPG"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_6_a",
+      "course_title": "大蝴蝶 (A款) - 經典圓潤",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Medium-sized-ornament@main/Butterfly%20A1.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/medium-sized-ornament/butterfly-a-1.jpg",
+      "new_path": "hwan/large-butterfly-a/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/large-butterfly-a/cover.jpg",
+      "old_ref_repo_path": "Medium-sized-ornament/Butterfly A1.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_6_a",
+      "course_title": "大蝴蝶 (A款) - 經典圓潤",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Medium-sized-ornament@main/Butterfly%20A2.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/medium-sized-ornament/butterfly-a-2.jpg",
+      "new_path": "hwan/large-butterfly-a/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/large-butterfly-a/02.jpg",
+      "old_ref_repo_path": "Medium-sized-ornament/Butterfly A2.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_6_b",
+      "course_title": "大蝴蝶 (B款) - 靈動展翅",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Medium-sized-ornament@main/Butterfly%20B1.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/medium-sized-ornament/butterfly-b-1.jpg",
+      "new_path": "hwan/large-butterfly-b/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/large-butterfly-b/cover.jpg",
+      "old_ref_repo_path": "Medium-sized-ornament/Butterfly B1.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_6_b",
+      "course_title": "大蝴蝶 (B款) - 靈動展翅",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Medium-sized-ornament@main/Butterfly%20B2.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/medium-sized-ornament/butterfly-b-2.jpg",
+      "new_path": "hwan/large-butterfly-b/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/large-butterfly-b/02.jpg",
+      "old_ref_repo_path": "Medium-sized-ornament/Butterfly B2.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_6_c",
+      "course_title": "大蝴蝶 (C款) - 華麗對稱",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Medium-sized-ornament@main/Butterfly%20C1.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/medium-sized-ornament/butterfly-c-1.jpg",
+      "new_path": "hwan/large-butterfly-c/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/large-butterfly-c/cover.jpg",
+      "old_ref_repo_path": "Medium-sized-ornament/Butterfly C1.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_6_c",
+      "course_title": "大蝴蝶 (C款) - 華麗對稱",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Medium-sized-ornament@main/Butterfly%20C2.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/medium-sized-ornament/butterfly-c-2.jpg",
+      "new_path": "hwan/large-butterfly-c/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/large-butterfly-c/02.jpg",
+      "old_ref_repo_path": "Medium-sized-ornament/Butterfly C2.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_8",
+      "course_title": "飾品盒",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Jewelry-box@main/Jewelry%20box1.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/jewelry-box/jewelry-box-1.jpg",
+      "new_path": "hwan/jewelry-box/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/jewelry-box/cover.jpg",
+      "old_ref_repo_path": "Jewelry-box/Jewelry box1.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_8",
+      "course_title": "飾品盒",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Jewelry-box@main/Jewelry%20box2.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/jewelry-box/jewelry-box-2.jpg",
+      "new_path": "hwan/jewelry-box/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/jewelry-box/02.jpg",
+      "old_ref_repo_path": "Jewelry-box/Jewelry box2.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_8",
+      "course_title": "飾品盒",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Jewelry-box@main/Jewelry%20box3.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/jewelry-box/jewelry-box-3.jpg",
+      "new_path": "hwan/jewelry-box/03.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/jewelry-box/03.jpg",
+      "old_ref_repo_path": "Jewelry-box/Jewelry box3.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_9",
+      "course_title": "花花玻璃盤",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Jewelry-box@main/Flower%20Jewelry%20Box1.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/jewelry-box/flower-jewelry-box-1.jpg",
+      "new_path": "hwan/flower-glass-plate/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/flower-glass-plate/cover.jpg",
+      "old_ref_repo_path": "Jewelry-box/Flower Jewelry Box1.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_9",
+      "course_title": "花花玻璃盤",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Jewelry-box@main/Flower%20Jewelry%20Box2.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/jewelry-box/flower-jewelry-box-2.jpg",
+      "new_path": "hwan/flower-glass-plate/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/flower-glass-plate/02.jpg",
+      "old_ref_repo_path": "Jewelry-box/Flower Jewelry Box2.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_10",
+      "course_title": "小窗鏡子",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Mirror@main/window1.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/mirror/window-1.jpg",
+      "new_path": "hwan/window-mirror/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/window-mirror/cover.jpg",
+      "old_ref_repo_path": "Mirror/window1.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_10",
+      "course_title": "小窗鏡子",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Mirror@main/window2.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/mirror/window-2.jpg",
+      "new_path": "hwan/window-mirror/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/window-mirror/02.jpg",
+      "old_ref_repo_path": "Mirror/window2.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_10",
+      "course_title": "小窗鏡子",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Mirror@main/window3.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/mirror/window-3.jpg",
+      "new_path": "hwan/window-mirror/03.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/window-mirror/03.jpg",
+      "old_ref_repo_path": "Mirror/window3.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_11",
+      "course_title": "緞帶鏡手鏡",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/mirror@main/ribbon1.JPG",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/mirror/ribbon-1.jpg",
+      "new_path": "hwan/ribbon-mirror/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/ribbon-mirror/cover.jpg",
+      "old_ref_repo_path": "mirror/ribbon1.JPG"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_11",
+      "course_title": "緞帶鏡手鏡",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/mirror@main/ribbon1.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/mirror/ribbon-1.jpg",
+      "new_path": "hwan/ribbon-mirror/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/ribbon-mirror/cover.jpg",
+      "note": "正式站此網址大小寫與原 repo 檔名不符，jsDelivr 回傳 404（正式站該處會破圖）；測試站已改用正確的原圖縮小版",
+      "old_ref_repo_path": "mirror/ribbon1.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_11",
+      "course_title": "緞帶鏡手鏡",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/mirror@main/ribbon2.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/mirror/ribbon-2.jpg",
+      "new_path": "hwan/ribbon-mirror/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/ribbon-mirror/02.jpg",
+      "note": "正式站此網址大小寫與原 repo 檔名不符，jsDelivr 回傳 404（正式站該處會破圖）；測試站已改用正確的原圖縮小版",
+      "old_ref_repo_path": "mirror/ribbon2.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_11",
+      "course_title": "緞帶鏡手鏡",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/mirror@main/ribbon3.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/mirror/ribbon-3.jpg",
+      "new_path": "hwan/ribbon-mirror/03.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/ribbon-mirror/03.jpg",
+      "old_ref_repo_path": "mirror/ribbon3.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_11_2",
+      "course_title": "花花鏡",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/mirror@main/Flower%20Mirror1.JPG",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/mirror/flower-mirror-1.jpg",
+      "new_path": "hwan/flower-mirror/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/flower-mirror/cover.jpg",
+      "old_ref_repo_path": "mirror/Flower Mirror1.JPG"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_11_2",
+      "course_title": "花花鏡",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/mirror@main/Flower%20Mirror1.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/mirror/flower-mirror-1.jpg",
+      "new_path": "hwan/flower-mirror/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/flower-mirror/cover.jpg",
+      "note": "正式站此網址大小寫與原 repo 檔名不符，jsDelivr 回傳 404（正式站該處會破圖）；測試站已改用正確的原圖縮小版",
+      "old_ref_repo_path": "mirror/Flower Mirror1.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_11_2",
+      "course_title": "花花鏡",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/mirror@main/Flower%20Mirror2.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/mirror/flower-mirror-2.jpg",
+      "new_path": "hwan/flower-mirror/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/flower-mirror/02.jpg",
+      "old_ref_repo_path": "mirror/Flower Mirror2.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_11_3",
+      "course_title": "菱形鏡",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/mirror@main/diamond1.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/mirror/diamond-1.jpg",
+      "new_path": "hwan/diamond-mirror/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/diamond-mirror/cover.jpg",
+      "old_ref_repo_path": "mirror/diamond1.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_11_3",
+      "course_title": "菱形鏡",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/mirror@main/diamond2.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/mirror/diamond-2.jpg",
+      "new_path": "hwan/diamond-mirror/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/diamond-mirror/02.jpg",
+      "old_ref_repo_path": "mirror/diamond2.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_13",
+      "course_title": "大燈 A 款",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/lamp@main/A01.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/lamp/a-01.jpg",
+      "new_path": "hwan/large-lamp-a/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/large-lamp-a/cover.jpg",
+      "old_ref_repo_path": "lamp/A01.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_13",
+      "course_title": "大燈 A 款",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/lamp@main/bigA1.JPG",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/lamp/big-a-1.jpg",
+      "new_path": "hwan/large-lamp-a/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/large-lamp-a/02.jpg",
+      "old_ref_repo_path": "lamp/bigA1.JPG"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_13",
+      "course_title": "大燈 A 款",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/lamp@main/bigA2.JPG",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/lamp/big-a-2.jpg",
+      "new_path": "hwan/large-lamp-a/03.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/large-lamp-a/03.jpg",
+      "old_ref_repo_path": "lamp/bigA2.JPG"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_13",
+      "course_title": "大燈 A 款",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/lamp@main/bigA3.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/lamp/big-a-3.jpg",
+      "new_path": "hwan/large-lamp-a/04.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/large-lamp-a/04.jpg",
+      "old_ref_repo_path": "lamp/bigA3.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_13",
+      "course_title": "大燈 A 款",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/lamp@main/bigA4.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/lamp/big-a-4.jpg",
+      "new_path": "hwan/large-lamp-a/05.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/large-lamp-a/05.jpg",
+      "old_ref_repo_path": "lamp/bigA4.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_13",
+      "course_title": "大燈 A 款",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/lamp@main/bigA5.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/lamp/big-a-5.jpg",
+      "new_path": "hwan/large-lamp-a/06.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/large-lamp-a/06.jpg",
+      "old_ref_repo_path": "lamp/bigA5.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_13",
+      "course_title": "大燈 A 款",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/lamp@main/bigA6.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/lamp/big-a-6.jpg",
+      "new_path": "hwan/large-lamp-a/07.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/large-lamp-a/07.jpg",
+      "old_ref_repo_path": "lamp/bigA6.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_14",
+      "course_title": "大燈 B 款",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/lamp@main/B1.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/lamp/b-1.jpg",
+      "new_path": "hwan/large-lamp-b/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/large-lamp-b/cover.jpg",
+      "old_ref_repo_path": "lamp/B1.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_14",
+      "course_title": "大燈 B 款",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/lamp@main/big%EF%BC%A32.JPG",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/lamp/big-c-2.jpg",
+      "new_path": "hwan/large-lamp-b/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/large-lamp-b/02.jpg",
+      "old_ref_repo_path": "lamp/bigＣ2.JPG"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_14",
+      "course_title": "大燈 B 款",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/lamp@main/big%EF%BC%A33.JPG",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/lamp/big-c-3.jpg",
+      "new_path": "hwan/large-lamp-b/03.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/large-lamp-b/03.jpg",
+      "old_ref_repo_path": "lamp/bigＣ3.JPG"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_14",
+      "course_title": "大燈 B 款",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/lamp@main/big%EF%BC%A31.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/lamp/big-c-1.jpg",
+      "new_path": "hwan/large-lamp-b/04.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/large-lamp-b/04.jpg",
+      "old_ref_repo_path": "lamp/bigＣ1.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_15",
+      "course_title": "大燈 C 款",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/lamp@main/C1.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/lamp/c-1.jpg",
+      "new_path": "hwan/large-lamp-c/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/large-lamp-c/cover.jpg",
+      "old_ref_repo_path": "lamp/C1.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_15",
+      "course_title": "大燈 C 款",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/lamp@main/big%EF%BC%A41.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/lamp/big-d-1.jpg",
+      "new_path": "hwan/large-lamp-c/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/large-lamp-c/02.jpg",
+      "old_ref_repo_path": "lamp/bigＤ1.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_15",
+      "course_title": "大燈 C 款",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/lamp@main/big%EF%BC%A43.JPG",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/lamp/big-d-3.jpg",
+      "new_path": "hwan/large-lamp-c/03.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/large-lamp-c/03.jpg",
+      "old_ref_repo_path": "lamp/bigＤ3.JPG"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_15",
+      "course_title": "大燈 C 款",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/lamp@main/big%EF%BC%A42.JPG",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/lamp/big-d-2.jpg",
+      "new_path": "hwan/large-lamp-c/04.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/large-lamp-c/04.jpg",
+      "old_ref_repo_path": "lamp/bigＤ2.JPG"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_15",
+      "course_title": "大燈 C 款",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/lamp@main/big%EF%BC%A44.JPG",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/lamp/big-d-4.jpg",
+      "new_path": "hwan/large-lamp-c/05.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/large-lamp-c/05.jpg",
+      "old_ref_repo_path": "lamp/bigＤ4.JPG"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_16",
+      "course_title": "小燈 A 款",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/small@main/Small%EF%BC%A11.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/small/small-a-1.jpg",
+      "new_path": "hwan/small-lamp-a/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/small-lamp-a/cover.jpg",
+      "old_ref_repo_path": "small/SmallＡ1.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_16",
+      "course_title": "小燈 A 款",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/small@main/Small%EF%BC%A12.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/small/small-a-2.jpg",
+      "new_path": "hwan/small-lamp-a/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/small-lamp-a/02.jpg",
+      "old_ref_repo_path": "small/SmallＡ2.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_17",
+      "course_title": "小燈 B 款",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/small@main/SmallB1.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/small/small-b-1.jpg",
+      "new_path": "hwan/small-lamp-b/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/small-lamp-b/cover.jpg",
+      "old_ref_repo_path": "small/SmallB1.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_18",
+      "course_title": "小燈 C 款",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/small@main/Small%EF%BC%A31.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/small/small-c-1.jpg",
+      "new_path": "hwan/small-lamp-c/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/small-lamp-c/cover.jpg",
+      "old_ref_repo_path": "small/SmallＣ1.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_18",
+      "course_title": "小燈 C 款",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/small@main/SmallC2.JPG",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/small/small-c-2.jpg",
+      "new_path": "hwan/small-lamp-c/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/small-lamp-c/02.jpg",
+      "old_ref_repo_path": "small/SmallC2.JPG"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_18",
+      "course_title": "小燈 C 款",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/small@main/SmallC3.JPG",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/small/small-c-3.jpg",
+      "new_path": "hwan/small-lamp-c/03.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/small-lamp-c/03.jpg",
+      "old_ref_repo_path": "small/SmallC3.JPG"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_2_1",
+      "course_title": "小蝴蝶吊飾",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/hwan-Hanging-ornament@main/hanging-ornament01.JPG",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/hwan-hanging-ornament/hanging-ornament-01.jpg",
+      "new_path": "hwan/hanging-ornament/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/hanging-ornament/cover.jpg",
+      "old_ref_repo_path": "hwan-Hanging-ornament/hanging-ornament01.JPG"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_2_2",
+      "course_title": "愛心緞帶吊飾",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/hwan-Hanging-ornament@main/hanging-ornament02.JPG",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/hwan-hanging-ornament/hanging-ornament-02.jpg",
+      "new_path": "hwan/hanging-ornament/gallery-02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/hanging-ornament/gallery-02.jpg",
+      "old_ref_repo_path": "hwan-Hanging-ornament/hanging-ornament02.JPG"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_2_3",
+      "course_title": "十字架吊飾",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/hwan-Hanging-ornament@main/hanging-ornament03.JPG",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/hwan-hanging-ornament/hanging-ornament-03.jpg",
+      "new_path": "hwan/hanging-ornament/style-03-cross.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/hanging-ornament/style-03-cross.jpg",
+      "old_ref_repo_path": "hwan-Hanging-ornament/hanging-ornament03.JPG"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_2_4",
+      "course_title": "仙人掌吊飾",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/hwan-Hanging-ornament@main/hanging-ornament04.JPG",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/hwan-hanging-ornament/hanging-ornament-04.jpg",
+      "new_path": "hwan/hanging-ornament/style-04-cactus.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/hanging-ornament/style-04-cactus.jpg",
+      "old_ref_repo_path": "hwan-Hanging-ornament/hanging-ornament04.JPG"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_2_5",
+      "course_title": "閃亮星星吊飾",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/hwan-Hanging-ornament@main/Hanging%20ornament05.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/hwan-hanging-ornament/hanging-ornament-05-2.jpg",
+      "new_path": "hwan/hanging-ornament/style-05-star.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/hanging-ornament/style-05-star.jpg",
+      "old_ref_repo_path": "hwan-Hanging-ornament/Hanging ornament05.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_2_6",
+      "course_title": "幸運草吊飾",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/hwan-Hanging-ornament@main/Hanging%20ornament06.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/hwan-hanging-ornament/hanging-ornament-06-2.jpg",
+      "new_path": "hwan/hanging-ornament/style-06-clover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/hanging-ornament/style-06-clover.jpg",
+      "old_ref_repo_path": "hwan-Hanging-ornament/Hanging ornament06.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_2_7",
+      "course_title": "冰淇淋吊飾",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/hwan-Hanging-ornament@main/Hanging%20ornament07.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/hwan-hanging-ornament/hanging-ornament-07-2.jpg",
+      "new_path": "hwan/hanging-ornament/style-07-icecream.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/hanging-ornament/style-07-icecream.jpg",
+      "old_ref_repo_path": "hwan-Hanging-ornament/Hanging ornament07.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_2_8",
+      "course_title": "鬱金香吊飾",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/hwan-Hanging-ornament@main/Hanging%20ornament08.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/hwan-hanging-ornament/hanging-ornament-08.jpg",
+      "new_path": "hwan/hanging-ornament/style-08-tulip.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/hanging-ornament/style-08-tulip.jpg",
+      "old_ref_repo_path": "hwan-Hanging-ornament/Hanging ornament08.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_2_9",
+      "course_title": "愛心櫻桃吊飾",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/hwan-Hanging-ornament@main/Hanging%20ornament09.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/hwan-hanging-ornament/hanging-ornament-09.jpg",
+      "new_path": "hwan/hanging-ornament/style-09-heart-cherry.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/hanging-ornament/style-09-heart-cherry.jpg",
+      "old_ref_repo_path": "hwan-Hanging-ornament/Hanging ornament09.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_2_10",
+      "course_title": "圓圓櫻桃吊飾",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/hwan-Hanging-ornament@main/Hanging%20ornament10.jpg",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/hwan-hanging-ornament/hanging-ornament-10.jpg",
+      "new_path": "hwan/hanging-ornament/style-10-round-cherry.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/hanging-ornament/style-10-round-cherry.jpg",
+      "old_ref_repo_path": "hwan-Hanging-ornament/Hanging ornament10.jpg"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_4_2",
+      "course_title": "中蝴蝶 ②",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Medium-sized-ornament@main/medium-sized%20butterfly-2-01.JPG",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/medium-sized-ornament/medium-sized-butterfly-2-01.jpg",
+      "new_path": "hwan/medium-butterfly-2/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/medium-butterfly-2/cover.jpg",
+      "note": "正式站此網址大小寫與原 repo 檔名不符，jsDelivr 回傳 404（正式站該處會破圖）；測試站已改用正確的原圖縮小版",
+      "old_ref_repo_path": "Medium-sized-ornament/medium-sized butterfly-2-01.JPG"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_11",
+      "course_title": "緞帶鏡手鏡",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/mirror@main/ribbon2.JPG",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/mirror/ribbon-2.jpg",
+      "new_path": "hwan/ribbon-mirror/02.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/ribbon-mirror/02.jpg",
+      "old_ref_repo_path": "mirror/ribbon2.JPG"
+    },
+    {
+      "site": "hwan",
+      "course_id": "c_11_2",
+      "course_title": "花花鏡",
+      "section": "課程介紹",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/Mirror@main/Flower%20Mirror1.JPG",
+      "old_ref_kind": "正式站舊網址 (jsDelivr → hwanstainedglass-sys)",
+      "test_site_path": "/images/mirror/flower-mirror-1.jpg",
+      "new_path": "hwan/flower-mirror/cover.jpg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/hwan/flower-mirror/cover.jpg",
+      "old_ref_repo_path": "Mirror/Flower Mirror1.JPG"
+    },
+    {
+      "site": "homepage",
+      "course_id": "home",
+      "course_title": "主頁首圖",
+      "section": "主頁",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/olaeh-wan@main/%E7%B6%B2%E9%A0%81.svg",
+      "old_ref_kind": "正式站舊網址（同一張 網頁.svg 的不同 CDN 備援網址）",
+      "test_site_path": null,
+      "new_path": "homepage/home.svg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/homepage/home.svg"
+    },
+    {
+      "site": "homepage",
+      "course_id": "home",
+      "course_title": "主頁首圖",
+      "section": "主頁",
+      "old_ref": "https://cdn.jsdelivr.net/gh/hwanstainedglass-sys/olaeh-wan@a77fe8a6001a59adbf64032401d1bd47e237c889/%E7%B6%B2%E9%A0%81.svg",
+      "old_ref_kind": "正式站舊網址（同一張 網頁.svg 的不同 CDN 備援網址）",
+      "test_site_path": null,
+      "new_path": "homepage/home.svg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/homepage/home.svg"
+    },
+    {
+      "site": "homepage",
+      "course_id": "home",
+      "course_title": "主頁首圖",
+      "section": "主頁",
+      "old_ref": "https://fastly.jsdelivr.net/gh/hwanstainedglass-sys/olaeh-wan@main/%E7%B6%B2%E9%A0%81.svg",
+      "old_ref_kind": "正式站舊網址（同一張 網頁.svg 的不同 CDN 備援網址）",
+      "test_site_path": null,
+      "new_path": "homepage/home.svg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/homepage/home.svg"
+    },
+    {
+      "site": "homepage",
+      "course_id": "home",
+      "course_title": "主頁首圖",
+      "section": "主頁",
+      "old_ref": "https://gcore.jsdelivr.net/gh/hwanstainedglass-sys/olaeh-wan@main/%E7%B6%B2%E9%A0%81.svg",
+      "old_ref_kind": "正式站舊網址（同一張 網頁.svg 的不同 CDN 備援網址）",
+      "test_site_path": null,
+      "new_path": "homepage/home.svg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/homepage/home.svg"
+    },
+    {
+      "site": "homepage",
+      "course_id": "home",
+      "course_title": "主頁首圖",
+      "section": "主頁",
+      "old_ref": "https://cdn.statically.io/gh/hwanstainedglass-sys/olaeh-wan/main/%E7%B6%B2%E9%A0%81.svg",
+      "old_ref_kind": "正式站舊網址（同一張 網頁.svg 的不同 CDN 備援網址）",
+      "test_site_path": null,
+      "new_path": "homepage/home.svg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/homepage/home.svg"
+    },
+    {
+      "site": "homepage",
+      "course_id": "home",
+      "course_title": "主頁首圖",
+      "section": "主頁",
+      "old_ref": "https://raw.githubusercontent.com/hwanstainedglass-sys/olaeh-wan/main/%E7%B6%B2%E9%A0%81.svg",
+      "old_ref_kind": "正式站舊網址（同一張 網頁.svg 的不同 CDN 備援網址）",
+      "test_site_path": null,
+      "new_path": "homepage/home.svg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/homepage/home.svg"
+    },
+    {
+      "site": "homepage",
+      "course_id": "home",
+      "course_title": "主頁首圖",
+      "section": "主頁",
+      "old_ref": "https://raw.githubusercontent.com/hwanstainedglass-sys/olaeh-wan/a77fe8a6001a59adbf64032401d1bd47e237c889/%E7%B6%B2%E9%A0%81.svg",
+      "old_ref_kind": "正式站舊網址（同一張 網頁.svg 的不同 CDN 備援網址）",
+      "test_site_path": null,
+      "new_path": "homepage/home.svg",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/homepage/home.svg"
+    },
+    {
+      "site": "homepage",
+      "course_id": "favicon",
+      "course_title": "網站圖示",
+      "section": "瀏覽器分頁圖示",
+      "old_ref": "/favicon.ico",
+      "old_ref_kind": "正式站本地檔",
+      "test_site_path": "/favicon.ico",
+      "new_path": "shared/favicon.ico",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/shared/favicon.ico"
+    },
+    {
+      "site": "olae",
+      "course_id": "favicon",
+      "course_title": "網站圖示",
+      "section": "瀏覽器分頁圖示",
+      "old_ref": "/favicon.ico",
+      "old_ref_kind": "正式站本地檔",
+      "test_site_path": "/favicon.ico",
+      "new_path": "shared/favicon.ico",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/shared/favicon.ico"
+    },
+    {
+      "site": "hwan",
+      "course_id": "favicon",
+      "course_title": "網站圖示",
+      "section": "瀏覽器分頁圖示",
+      "old_ref": "/favicon.ico",
+      "old_ref_kind": "正式站本地檔",
+      "test_site_path": "/favicon.ico",
+      "new_path": "shared/favicon.ico",
+      "raw_url": "https://raw.githubusercontent.com/jimmy12343721-design/olae-hwan-assets/main/shared/favicon.ico"
+    }
+  ]
+}
